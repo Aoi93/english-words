@@ -1,32 +1,3728 @@
 [
-  {"word":"ubiquitous","ipa":"/juːˈbɪkwɪtəs/","meaning":"có mặt khắp nơi","example":"Smartphones are ubiquitous these days."},
-  {"word":"mitigate","ipa":"/ˈmɪtɪɡeɪt/","meaning":"giảm nhẹ","example":"We must mitigate the risk."},
-  {"word":"ambiguous","ipa":"/æmˈbɪɡjuəs/","meaning":"mơ hồ, không rõ ràng","example":"His answer was ambiguous."},
-  {"word":"resilient","ipa":"/rɪˈzɪliənt/","meaning":"kiên cường, mau phục hồi","example":"Children are often very resilient."},
-  {"word":"inevitable","ipa":"/ɪnˈevɪtəbl/","meaning":"không thể tránh khỏi","example":"Change is inevitable."},
-  {"word":"comprehensive","ipa":"/ˌkɒmprɪˈhensɪv/","meaning":"toàn diện","example":"She wrote a comprehensive report."},
-  {"word":"deteriorate","ipa":"/dɪˈtɪəriəreɪt/","meaning":"xấu đi, suy giảm","example":"His health began to deteriorate."},
-  {"word":"substantial","ipa":"/səbˈstænʃl/","meaning":"đáng kể, lớn","example":"There was a substantial increase in sales."},
-  {"word":"reluctant","ipa":"/rɪˈlʌktənt/","meaning":"miễn cưỡng","example":"He was reluctant to leave."},
-  {"word":"advocate","ipa":"/ˈædvəkeɪt/","meaning":"ủng hộ, biện hộ","example":"She advocates for human rights."},
-  {"word":"coherent","ipa":"/kəʊˈhɪərənt/","meaning":"mạch lạc, chặt chẽ","example":"He gave a coherent explanation."},
-  {"word":"feasible","ipa":"/ˈfiːzəbl/","meaning":"khả thi","example":"Is the plan feasible?"},
-  {"word":"scrutiny","ipa":"/ˈskruːtəni/","meaning":"sự xem xét kỹ lưỡng","example":"The proposal is under scrutiny."},
-  {"word":"thrive","ipa":"/θraɪv/","meaning":"phát triển mạnh","example":"Small businesses thrive here."},
-  {"word":"obsolete","ipa":"/ˈɒbsəliːt/","meaning":"lỗi thời","example":"This technology is now obsolete."},
-  {"word":"diligent","ipa":"/ˈdɪlɪdʒənt/","meaning":"siêng năng, cần cù","example":"She is a diligent student."},
-  {"word":"controversial","ipa":"/ˌkɒntrəˈvɜːʃl/","meaning":"gây tranh cãi","example":"It was a controversial decision."},
-  {"word":"implement","ipa":"/ˈɪmplɪment/","meaning":"triển khai, thực hiện","example":"We will implement the new policy."},
-  {"word":"vulnerable","ipa":"/ˈvʌlnərəbl/","meaning":"dễ bị tổn thương","example":"Old people are vulnerable to the cold."},
-  {"word":"prioritize","ipa":"/praɪˈɒrɪtaɪz/","meaning":"ưu tiên","example":"You need to prioritize your tasks."},
-  {"word":"sustainable","ipa":"/səˈsteɪnəbl/","meaning":"bền vững","example":"We need sustainable energy sources."},
-  {"word":"convey","ipa":"/kənˈveɪ/","meaning":"truyền đạt","example":"Words cannot convey how I feel."},
-  {"word":"hinder","ipa":"/ˈhɪndər/","meaning":"cản trở","example":"Bad weather hindered the search."},
-  {"word":"profound","ipa":"/prəˈfaʊnd/","meaning":"sâu sắc","example":"The book had a profound effect on me."},
-  {"word":"negligible","ipa":"/ˈneɡlɪdʒəbl/","meaning":"không đáng kể","example":"The cost is negligible."},
-  {"word":"elaborate","ipa":"/ɪˈlæbəreɪt/","meaning":"giải thích chi tiết","example":"Could you elaborate on that point?"},
-  {"word":"meticulous","ipa":"/məˈtɪkjələs/","meaning":"tỉ mỉ, cẩn thận","example":"He is meticulous about his work."},
-  {"word":"pragmatic","ipa":"/præɡˈmætɪk/","meaning":"thực tế","example":"She takes a pragmatic approach."},
-  {"word":"alleviate","ipa":"/əˈliːvieɪt/","meaning":"làm dịu bớt","example":"This medicine will alleviate the pain."},
-  {"word":"consequently","ipa":"/ˈkɒnsɪkwəntli/","meaning":"do đó","example":"He missed the bus; consequently, he was late."}
+ {
+  "word": "ubiquitous",
+  "ipa": "/juːˈbɪkwɪtəs/",
+  "meaning": "có mặt khắp nơi",
+  "example": "Smartphones are ubiquitous these days."
+ },
+ {
+  "word": "mitigate",
+  "ipa": "/ˈmɪtɪɡeɪt/",
+  "meaning": "giảm nhẹ",
+  "example": "We must mitigate the risk."
+ },
+ {
+  "word": "ambiguous",
+  "ipa": "/æmˈbɪɡjuəs/",
+  "meaning": "mơ hồ, không rõ ràng",
+  "example": "His answer was ambiguous."
+ },
+ {
+  "word": "resilient",
+  "ipa": "/rɪˈzɪliənt/",
+  "meaning": "kiên cường, mau phục hồi",
+  "example": "Children are often very resilient."
+ },
+ {
+  "word": "inevitable",
+  "ipa": "/ɪnˈevɪtəbl/",
+  "meaning": "không thể tránh khỏi",
+  "example": "Change is inevitable."
+ },
+ {
+  "word": "comprehensive",
+  "ipa": "/ˌkɒmprɪˈhensɪv/",
+  "meaning": "toàn diện",
+  "example": "She wrote a comprehensive report."
+ },
+ {
+  "word": "deteriorate",
+  "ipa": "/dɪˈtɪəriəreɪt/",
+  "meaning": "xấu đi, suy giảm",
+  "example": "His health began to deteriorate."
+ },
+ {
+  "word": "substantial",
+  "ipa": "/səbˈstænʃl/",
+  "meaning": "đáng kể, lớn",
+  "example": "There was a substantial increase in sales."
+ },
+ {
+  "word": "reluctant",
+  "ipa": "/rɪˈlʌktənt/",
+  "meaning": "miễn cưỡng",
+  "example": "He was reluctant to leave."
+ },
+ {
+  "word": "advocate",
+  "ipa": "/ˈædvəkeɪt/",
+  "meaning": "ủng hộ, biện hộ",
+  "example": "She advocates for human rights."
+ },
+ {
+  "word": "coherent",
+  "ipa": "/kəʊˈhɪərənt/",
+  "meaning": "mạch lạc, chặt chẽ",
+  "example": "He gave a coherent explanation."
+ },
+ {
+  "word": "feasible",
+  "ipa": "/ˈfiːzəbl/",
+  "meaning": "khả thi",
+  "example": "Is the plan feasible?"
+ },
+ {
+  "word": "scrutiny",
+  "ipa": "/ˈskruːtəni/",
+  "meaning": "sự xem xét kỹ lưỡng",
+  "example": "The proposal is under scrutiny."
+ },
+ {
+  "word": "thrive",
+  "ipa": "/θraɪv/",
+  "meaning": "phát triển mạnh",
+  "example": "Small businesses thrive here."
+ },
+ {
+  "word": "obsolete",
+  "ipa": "/ˈɒbsəliːt/",
+  "meaning": "lỗi thời",
+  "example": "This technology is now obsolete."
+ },
+ {
+  "word": "diligent",
+  "ipa": "/ˈdɪlɪdʒənt/",
+  "meaning": "siêng năng, cần cù",
+  "example": "She is a diligent student."
+ },
+ {
+  "word": "controversial",
+  "ipa": "/ˌkɒntrəˈvɜːʃl/",
+  "meaning": "gây tranh cãi",
+  "example": "It was a controversial decision."
+ },
+ {
+  "word": "implement",
+  "ipa": "/ˈɪmplɪment/",
+  "meaning": "triển khai, thực hiện",
+  "example": "We will implement the new policy."
+ },
+ {
+  "word": "vulnerable",
+  "ipa": "/ˈvʌlnərəbl/",
+  "meaning": "dễ bị tổn thương",
+  "example": "Old people are vulnerable to the cold."
+ },
+ {
+  "word": "prioritize",
+  "ipa": "/praɪˈɒrɪtaɪz/",
+  "meaning": "ưu tiên",
+  "example": "You need to prioritize your tasks."
+ },
+ {
+  "word": "sustainable",
+  "ipa": "/səˈsteɪnəbl/",
+  "meaning": "bền vững",
+  "example": "We need sustainable energy sources."
+ },
+ {
+  "word": "convey",
+  "ipa": "/kənˈveɪ/",
+  "meaning": "truyền đạt",
+  "example": "Words cannot convey how I feel."
+ },
+ {
+  "word": "hinder",
+  "ipa": "/ˈhɪndər/",
+  "meaning": "cản trở",
+  "example": "Bad weather hindered the search."
+ },
+ {
+  "word": "profound",
+  "ipa": "/prəˈfaʊnd/",
+  "meaning": "sâu sắc",
+  "example": "The book had a profound effect on me."
+ },
+ {
+  "word": "negligible",
+  "ipa": "/ˈneɡlɪdʒəbl/",
+  "meaning": "không đáng kể",
+  "example": "The cost is negligible."
+ },
+ {
+  "word": "elaborate",
+  "ipa": "/ɪˈlæbəreɪt/",
+  "meaning": "giải thích chi tiết",
+  "example": "Could you elaborate on that point?"
+ },
+ {
+  "word": "meticulous",
+  "ipa": "/məˈtɪkjələs/",
+  "meaning": "tỉ mỉ, cẩn thận",
+  "example": "He is meticulous about his work."
+ },
+ {
+  "word": "pragmatic",
+  "ipa": "/præɡˈmætɪk/",
+  "meaning": "thực tế",
+  "example": "She takes a pragmatic approach."
+ },
+ {
+  "word": "alleviate",
+  "ipa": "/əˈliːvieɪt/",
+  "meaning": "làm dịu bớt",
+  "example": "This medicine will alleviate the pain."
+ },
+ {
+  "word": "consequently",
+  "ipa": "/ˈkɒnsɪkwəntli/",
+  "meaning": "do đó",
+  "example": "He missed the bus; consequently, he was late."
+ },
+ {
+  "word": "alternative",
+  "ipa": "/ɒl.ˈtɜː(ɹ).nə.tɪv/",
+  "pos": "noun",
+  "meaning": "thay thế",
+  "definition": "A situation which allows a mutually exclusive choice between two or more possibilities; a choice between two or more possibilities.",
+  "example": "an alternative proposition",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/alternative-us.mp3"
+ },
+ {
+  "word": "circumstance",
+  "ipa": "/-æns/",
+  "pos": "noun",
+  "meaning": "hoàn cảnh, trường hợp, tình huống",
+  "definition": "That which attends, or relates to, or in some way affects, a fact or event; an attendant thing or state of things.",
+  "example": "That which attends, or relates to, or in some way affects, a fact or event; an attendant thing or state of things.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/circumstance-us.mp3"
+ },
+ {
+  "word": "comment",
+  "ipa": "/ˈkɒmɛnt/",
+  "pos": "noun",
+  "meaning": "bình luận",
+  "definition": "A spoken or written remark.",
+  "example": "I have no comment on that.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/comment-us.mp3"
+ },
+ {
+  "word": "compensate",
+  "ipa": "/ˈkɒm.pən.seɪt/",
+  "pos": "verb",
+  "meaning": "bù lại",
+  "definition": "To do (something good) after (something bad) happens",
+  "example": "It is hard work, but they will compensate you well for it.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/compensate-us.mp3"
+ },
+ {
+  "word": "component",
+  "ipa": "/kʌmˈpoʊnənt/",
+  "pos": "noun",
+  "meaning": "cấu kiện",
+  "definition": "A smaller, self-contained part of a larger entity. Often refers to a manufactured object that is part of a larger device.",
+  "example": "A CPU is a component of a computer.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/component-us.mp3"
+ },
+ {
+  "word": "consent",
+  "ipa": "/kənˈsɛnt/",
+  "pos": "noun",
+  "meaning": "sự chấp thuận",
+  "definition": "Voluntary agreement or permission.",
+  "example": "After reflecting a little bit, I've consented.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/consent-us.mp3"
+ },
+ {
+  "word": "considerable",
+  "ipa": "/kənˈsɪdəɹəbl̩/",
+  "pos": "noun",
+  "meaning": "đáng kế",
+  "definition": "A thing to be considered, consideration.",
+  "example": "I've spent a considerable amount of time on this.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/considerable-us.mp3"
+ },
+ {
+  "word": "constant",
+  "ipa": "/ˈkɒnstənt/",
+  "pos": "noun",
+  "meaning": "kiên trì, bển lòng",
+  "definition": "That which is permanent or invariable.",
+  "example": "constant time   constant space",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/constant-us.mp3"
+ },
+ {
+  "word": "constrain",
+  "ipa": "/kənˈstɹeɪn/",
+  "pos": "verb",
+  "meaning": "ràng buộc, kiềm chế",
+  "definition": "To force physically, by strong persuasion or pressuring; to compel; to oblige.",
+  "example": "To force physically, by strong persuasion or pressuring; to compel; to oblige.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/constrain-us.mp3"
+ },
+ {
+  "word": "contribute",
+  "ipa": "/kənˈt(ʃ)ɹɪb.juːt/",
+  "pos": "verb",
+  "meaning": "đóng góp, góp phần",
+  "definition": "To give something that is or becomes part of a larger whole.",
+  "example": "to contribute articles to a journal",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/contribute-us.mp3"
+ },
+ {
+  "word": "convene",
+  "ipa": "/kənˈvɪin/",
+  "pos": "verb",
+  "meaning": "triệu tập",
+  "definition": "To come together; to meet; to unite.",
+  "example": "To come together; to meet; to unite.",
+  "audio": ""
+ },
+ {
+  "word": "core",
+  "ipa": "/kɔː/",
+  "pos": "noun",
+  "meaning": "nòng cốt, hạt nhân",
+  "definition": "The central part of fruit, containing the kernels or seeds.",
+  "example": "the core of an apple or quince",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/core-us.mp3"
+ },
+ {
+  "word": "corporate",
+  "ipa": "/ˈkɔːp(ə)ɹət/",
+  "pos": "noun",
+  "meaning": "công ty",
+  "definition": "A bond issued by a corporation.",
+  "example": "McDonald's corporate issued a new policy today.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/corporate-uk.mp3"
+ },
+ {
+  "word": "correspond",
+  "ipa": "/ˌkɒɹəˈspɒnd/",
+  "pos": "verb",
+  "meaning": "trao đổi thư từ",
+  "definition": "(constructed with to) To be equivalent or similar in character, quantity, quality, origin, structure, function etc.",
+  "example": "I've been corresponding with my German pen pal for three years.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/correspond-us.mp3"
+ },
+ {
+  "word": "deduce",
+  "ipa": "/dɪˈdjuːs/",
+  "pos": "verb",
+  "meaning": "suy ra",
+  "definition": "To reach a conclusion by applying rules of logic to given premises.",
+  "example": "to deduce a part from the whole",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/deduce-us.mp3"
+ },
+ {
+  "word": "demonstrate",
+  "ipa": "/ˈdɛmənstɹeɪt/",
+  "pos": "verb",
+  "meaning": "chứng minh, giải thích",
+  "definition": "To show how to use (something).",
+  "example": "Can you demonstrate the new tools for us?",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/demonstrate-us.mp3"
+ },
+ {
+  "word": "document",
+  "ipa": "/ˈdɒkjʊmənt/",
+  "pos": "noun",
+  "meaning": "văn kiện, tài liệu, tư liệu",
+  "definition": "An original or official paper used as the basis, proof, or support of anything else, including any writing, book, or other instrument conveying information pertinent to such proof or support.",
+  "example": "He documented each step of the process as he did it, which was good when the investigation occurred.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/document-us-noun.mp3"
+ },
+ {
+  "word": "dominate",
+  "ipa": "/ˈdɒməˌneɪt/",
+  "pos": "adjective",
+  "meaning": "chiếm ưu thế, có ảnh hưởng, chi phối; kiểm chế",
+  "definition": "Ruling; governing; prevailing",
+  "example": "The dominant party controlled the government.",
+  "audio": ""
+ },
+ {
+  "word": "emphasis",
+  "ipa": "/ˈɛmfəsɪs/",
+  "pos": "noun",
+  "meaning": "nhấn mạnh, tầm quan trọng",
+  "definition": "Special weight or forcefulness given to something considered important.",
+  "example": "He paused for emphasis before saying who had won.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/emphasis-us.mp3"
+ },
+ {
+  "word": "ensure",
+  "ipa": "/ɪnˈʃɔː/",
+  "pos": "verb",
+  "meaning": "bảo đảm, chắc chắn",
+  "definition": "To make a pledge to (someone); to promise, guarantee (someone of something); to assure.",
+  "example": "I use an alarm clock to ensure that I get up on time.",
+  "audio": ""
+ },
+ {
+  "word": "exclude",
+  "ipa": "/ɪksˈkluːd/",
+  "pos": "verb",
+  "meaning": "ngăn chặn, loại trừ",
+  "definition": "To bar (someone) from entering; to keep out.",
+  "example": "to exclude young animals from the womb or from eggs",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/exclude-us.mp3"
+ },
+ {
+  "word": "framework",
+  "ipa": "/ˈfɹeɪm.wɜːk/",
+  "pos": "noun",
+  "meaning": "khuôn khổ",
+  "definition": "A support structure comprising joined parts or conglomerated particles and intervening open spaces of similar or larger size.",
+  "example": "These ‘three principles of connexion’ compose the framework of principles in Hume's account of the association of ideas.",
+  "audio": ""
+ },
+ {
+  "word": "fund",
+  "ipa": "/ˈfʌnd/",
+  "pos": "noun",
+  "meaning": "kho, quỹ; tài trợ, tiền bạc, đế tiền vào công quỹ",
+  "definition": "A sum or source of money.",
+  "example": "a fund for the maintenance of underprivileged students",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/fund-uk.mp3"
+ },
+ {
+  "word": "illustrate",
+  "ipa": "/ɪ.ˈlʌs.tɹeɪt/",
+  "pos": "verb",
+  "meaning": "minh họa, làm rõ ý",
+  "definition": "To shed light upon.",
+  "example": "We illustrate our definitions by including quotations or simple examples.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/illustrate-uk.mp3"
+ },
+ {
+  "word": "immigrate",
+  "ipa": "/ˈɪmɪɡɹeɪt/",
+  "pos": "verb",
+  "meaning": "nhập cư",
+  "definition": "To move into a foreign country to stay permanently.",
+  "example": "To move into a foreign country to stay permanently.",
+  "audio": ""
+ },
+ {
+  "word": "imply",
+  "ipa": "/ɪmˈplaɪ/",
+  "pos": "verb",
+  "meaning": "ngụ ý, bao hàm",
+  "definition": "(of a proposition) to have as a necessary consequence",
+  "example": "The proposition that \"all dogs are mammals\" implies that my dog is a mammal",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/imply-us.mp3"
+ },
+ {
+  "word": "initial",
+  "ipa": "/ɪˈnɪʃəl/",
+  "pos": "noun",
+  "meaning": "ban đầu",
+  "definition": "The first letter of a word or a name.",
+  "example": "You can get your initials printed at the top.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/initial-us.mp3"
+ },
+ {
+  "word": "instance",
+  "ipa": "/ˈɪnstəns/",
+  "pos": "noun",
+  "meaning": "ví dụ; trường hợp cá biệt",
+  "definition": "Urgency of manner or words; an urgent request; insistence.",
+  "example": "It sends some precious instance of itself/ After the thing it loves. Hamlet IV. v. ca. 1602",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/instance-us.mp3"
+ },
+ {
+  "word": "interact",
+  "ipa": "/ɪntəɹˈækt/",
+  "pos": "noun",
+  "meaning": "tương tác",
+  "definition": "A short act or piece between others, as in a play; a break between acts.",
+  "example": "A short act or piece between others, as in a play; a break between acts.",
+  "audio": ""
+ },
+ {
+  "word": "justify",
+  "ipa": "/ˈdʒʌstɪfaɪ/",
+  "pos": "verb",
+  "meaning": "căn đều,  lý lẽ, bằng chứng hoặc luận điểm để chứng minh sự đúng đắn hoặc sự hợp lý của một quyết định hoặc hành động.",
+  "definition": "To provide an acceptable explanation for.",
+  "example": "How can you justify spending so much money on clothes?",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/justify-us.mp3"
+ },
+ {
+  "word": "layer",
+  "ipa": "/leɪə/",
+  "pos": "noun",
+  "meaning": "tầng lớp",
+  "definition": "A single thickness of some material covering a surface.",
+  "example": "After the first coat of paint dried, he applied another layer.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/layer-us.mp3"
+ },
+ {
+  "word": "locate",
+  "ipa": "/ləʊˈkeɪt/",
+  "pos": "verb",
+  "meaning": "xác định vị trí, định vị",
+  "definition": "To place; to set in a particular spot or position.",
+  "example": "The council must locate the new hospital",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/locate-us.mp3"
+ },
+ {
+  "word": "minor",
+  "ipa": "/ˈmaɪnɚ/",
+  "pos": "noun",
+  "meaning": "nhỏ hơn, thứ yếu, không quan trọng",
+  "definition": "A person who is below the age of majority, consent, criminal responsibility or other adult responsibilities and accountabilities.",
+  "example": "It is illegal to sell weapons to minors under the age of eighteen.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/minor-us.mp3"
+ },
+ {
+  "word": "negate",
+  "ipa": "/nɪˈɡeɪt/",
+  "pos": "verb",
+  "meaning": "phủ nhận/bác bỏ",
+  "definition": "To deny the existence, evidence, or truth of; to contradict.",
+  "example": "The investigation tending to negate any supernatural influences.",
+  "audio": ""
+ },
+ {
+  "word": "outcome",
+  "ipa": "/ˈaʊtkʌm/",
+  "pos": "noun",
+  "meaning": "kết quả",
+  "definition": "That which is produced or occurs as a result of an event or process.",
+  "example": "A quality automobile is the outcome of the work of skilled engineers and thousands of workers.",
+  "audio": ""
+ },
+ {
+  "word": "partner",
+  "ipa": "/ˈpɐːtnə/",
+  "pos": "noun",
+  "meaning": "đối tác",
+  "definition": "Someone who is associated with another in a common activity or interest.",
+  "example": "Someone who is associated with another in a common activity or interest.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/partner-us.mp3"
+ },
+ {
+  "word": "philosophy",
+  "ipa": "/fɪˈlɒsəfi/",
+  "pos": "noun",
+  "meaning": "triết học, triết lý",
+  "definition": "The love of wisdom.",
+  "example": "Philosophy is often divided into five major branches: logic, metaphysics, epistemology, ethics and aesthetics.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/philosophy-us.mp3"
+ },
+ {
+  "word": "physical",
+  "ipa": "/ˈfɪzɪkəl/",
+  "pos": "noun",
+  "meaning": "vật chất; (thuộc) cơ thể",
+  "definition": "Physical examination.",
+  "example": "How long has it been since your last physical?",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/physical-us.mp3"
+ },
+ {
+  "word": "proportion",
+  "ipa": "/pɹəˈpɔːʃən/",
+  "pos": "noun",
+  "meaning": "cân xứng, cân đối",
+  "definition": "A quantity of something that is part of the whole amount or number.",
+  "example": "the proportion of the parts of a building, or of the body",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/proportion-us.mp3"
+ },
+ {
+  "word": "publish",
+  "ipa": "/ˈpʌblɪʃ/",
+  "pos": "verb",
+  "meaning": "xuất bản",
+  "definition": "To issue (something, such as printed work) for distribution and/or sale.",
+  "example": "Most of the sketches Faulkner published in 1925 appeared in the Sunday magazine section of the New Orleans Times-Picayune.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/publish-us.mp3"
+ },
+ {
+  "word": "react",
+  "ipa": "/ɹiːˈækt/",
+  "pos": "noun",
+  "meaning": "tác động trở lại, phản ứng",
+  "definition": "An emoji used to express a reaction to a post on social media.",
+  "example": "Sad reacts only",
+  "audio": ""
+ },
+ {
+  "word": "register",
+  "ipa": "/ˈɹɛdʒ.ɪs.tə/",
+  "pos": "noun",
+  "meaning": "đăng ký, ghi vào sổ; sổ sách, máy ghi",
+  "definition": "A machine that tabulates the amount of sales transactions, makes a permanent and cumulative record of them, and has a drawer in which cash can be kept.",
+  "example": "The teacher took the register by calling out each child's name.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/register-us.mp3"
+ },
+ {
+  "word": "rely",
+  "ipa": "/ɹɪˈlaɪ/",
+  "pos": "verb",
+  "meaning": "tin vào, tin cậy, tin tưởng vào",
+  "definition": "(with on or upon, formerly also with in) to trust; to have confidence in; to depend.",
+  "example": "(with on or upon, formerly also with in) to trust; to have confidence in; to depend.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/rely-us.mp3"
+ },
+ {
+  "word": "remove",
+  "ipa": "/ɹɪˈmuːv/",
+  "pos": "noun",
+  "meaning": "loại bỏ",
+  "definition": "The act of removing something.",
+  "example": "He removed the marbles from the bag.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/remove-us.mp3"
+ },
+ {
+  "word": "scheme",
+  "ipa": "/skiːm/",
+  "pos": "noun",
+  "meaning": "phối hợp",
+  "definition": "A systematic plan of future action.",
+  "example": "A systematic plan of future action.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/scheme-us.mp3"
+ },
+ {
+  "word": "sequence",
+  "ipa": "/ˈsiːkwəns/",
+  "pos": "noun",
+  "meaning": "trình tự",
+  "definition": "A set of things next to each other in a set order; a series",
+  "example": "Complete the listed tasks in sequence.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sequence-us.mp3"
+ },
+ {
+  "word": "sex",
+  "ipa": "/sɛks/",
+  "pos": "noun",
+  "meaning": "giới, giống",
+  "definition": "A category into which sexually-reproducing organisms are divided on the basis of their reproductive roles in their species.",
+  "example": "The effect of the medication is dependent upon age, sex, and other factors.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sex-us.mp3"
+ },
+ {
+  "word": "shift",
+  "ipa": "/ʃɪft/",
+  "pos": "noun",
+  "meaning": "đổi chỗ, luân phiên",
+  "definition": "A modifier key whose main function is shifting between two or more functions of any of certain other keys (usually by pressing Shift and the other button simultaneously).",
+  "example": "Just last week she bought a new shift at the market.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/shift-ca.mp3"
+ },
+ {
+  "word": "specify",
+  "ipa": "/ˈspɛsɪfaɪ/",
+  "pos": "verb",
+  "meaning": "chuyên môn hoá; chi tiết hoá; định rõ, ghi rõ",
+  "definition": "To state explicitly, or in detail, or as a condition.",
+  "example": "To state explicitly, or in detail, or as a condition.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/specify-uk.mp3"
+ },
+ {
+  "word": "sufficient",
+  "ipa": "/səˈfɪʃənt/",
+  "pos": "adjective",
+  "meaning": "đủ, thích đáng",
+  "definition": "Equal to the end proposed; adequate to what is needed; enough",
+  "example": "There is not sufficient access to the internet in many small rural villages.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sufficient-us.mp3"
+ },
+ {
+  "word": "task",
+  "ipa": "/tɑːsk/",
+  "pos": "noun",
+  "meaning": "nhiệm vụ",
+  "definition": "A piece of work done as part of one’s duties.",
+  "example": "The user killed the frozen task.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/task-1-us.mp3"
+ },
+ {
+  "word": "technical",
+  "ipa": "/ˈtɛk.nɪk.əl/",
+  "pos": "noun",
+  "meaning": "kỹ thuật, chuyên môn",
+  "definition": "A pickup truck with a gun mounted on it.",
+  "example": "The performance showed technical virtuosity, but lacked inspiration.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/technical-us.mp3"
+ },
+ {
+  "word": "technique",
+  "ipa": "/tɛkˈniːk/",
+  "pos": "noun",
+  "meaning": "phương pháp",
+  "definition": "The practical aspects of a given art, occupation etc.; formal requirements.",
+  "example": "The practical aspects of a given art, occupation etc.; formal requirements.",
+  "audio": ""
+ },
+ {
+  "word": "technology",
+  "ipa": "/tɛkˈnɒlədʒi/",
+  "pos": "noun",
+  "meaning": "công nghệ",
+  "definition": "The organization of knowledge for practical purposes.",
+  "example": "The organization of knowledge for practical purposes.",
+  "audio": ""
+ },
+ {
+  "word": "valid",
+  "ipa": "/ˈvælɪd/",
+  "pos": "adjective",
+  "meaning": "có hiệu lực",
+  "definition": "Well grounded or justifiable, pertinent.",
+  "example": "I will believe him as soon as he offers a valid answer.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/valid-uk.mp3"
+ },
+ {
+  "word": "volume",
+  "ipa": "/ˈvɒl.juːm/",
+  "pos": "noun",
+  "meaning": "thế tích",
+  "definition": "A three-dimensional measure of space that comprises a length, a width and a height. It is measured in units of cubic centimeters in metric, cubic inches or cubic feet in English measurement.",
+  "example": "The room is 9x12x8, so its volume is 864 cubic feet.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/volume-us.mp3"
+ },
+ {
+  "word": "access",
+  "ipa": "/ˈæksɛs/",
+  "pos": "noun",
+  "meaning": "truy cập",
+  "definition": "A way or means of approaching or entering; an entrance; a passage.",
+  "example": "an access of territory",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/access-1-us.mp3"
+ },
+ {
+  "word": "annual",
+  "ipa": "/ˈæn.ju.əl/",
+  "pos": "noun",
+  "meaning": "hàng năm, từng năm",
+  "definition": "An annual publication; a book, periodical, journal, report, comic book, yearbook, etc., which is published serially once a year, which may or may not be in addition to regular weekly or monthly publication.",
+  "example": "I read the magazine, but I usually don't purchase the annuals.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/annual-us.mp3"
+ },
+ {
+  "word": "apparent",
+  "ipa": "/əˈpæ.ɹənt/",
+  "pos": "adjective",
+  "meaning": "rõ ràng, rành mạch",
+  "definition": "Capable of being seen, or easily seen; open to view; visible to the eye, eyely; within sight or view.",
+  "example": "Capable of being seen, or easily seen; open to view; visible to the eye, eyely; within sight or view.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/apparent-us.mp3"
+ },
+ {
+  "word": "attitude",
+  "ipa": "/ˈætɪˌtjuːd/",
+  "pos": "noun",
+  "meaning": "góc nghiêng",
+  "definition": "The position of the body or way of carrying oneself.",
+  "example": "The ballet dancer walked with a graceful attitude.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/attitude-us.mp3"
+ },
+ {
+  "word": "civil",
+  "ipa": "/ˈsɪv.əl/",
+  "pos": "adjective",
+  "meaning": "(thuộc) công dân",
+  "definition": "Having to do with people and government office as opposed to the military or religion.",
+  "example": "She went into civil service because she wanted to help the people.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/civil-us.mp3"
+ },
+ {
+  "word": "commit",
+  "ipa": "/kəˈmɪt/",
+  "pos": "noun",
+  "meaning": "ủy nhiệm, ủy thác",
+  "definition": "The act of committing (e.g. a database transaction or source code into a source control repository), making it a permanent change.",
+  "example": "Tony should be committed to a nuthouse!",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/commit-uk.mp3"
+ },
+ {
+  "word": "communicate",
+  "ipa": "/kəˈmjuːnɪkeɪt/",
+  "pos": "verb",
+  "meaning": "giao thiệp, liên lạc",
+  "definition": "To impart",
+  "example": "To impart",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/communicate-us.mp3"
+ },
+ {
+  "word": "concentrate",
+  "ipa": "/ˈkɒn.sən.tɹeɪt/",
+  "pos": "noun",
+  "meaning": "tập trung",
+  "definition": "A substance that is in a condensed form.",
+  "example": "to concentrate rays of light into a focus",
+  "audio": ""
+ },
+ {
+  "word": "confer",
+  "ipa": "/kənˈfɜː/",
+  "pos": "verb",
+  "meaning": "trao tặng",
+  "definition": "To grant as a possession; to bestow.",
+  "example": "The college has conferred an honorary degree upon the visiting Prime Minister.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/confer-uk.mp3"
+ },
+ {
+  "word": "contrast",
+  "ipa": "/ˈkɒntɹɑːst/",
+  "pos": "noun",
+  "meaning": "tương phản",
+  "definition": "A difference in lightness, brightness and/or hue between two colours that makes them more or less distinguishable.",
+  "example": "Israel is a country of many contrasts.",
+  "audio": ""
+ },
+ {
+  "word": "cycle",
+  "ipa": "/ˈsaɪkəl/",
+  "pos": "noun",
+  "meaning": "chu kỳ, chu trình",
+  "definition": "An interval of space or time in which one set of events or phenomena is completed.",
+  "example": "the cycle of the seasons, or of the year",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/cycle-us.mp3"
+ },
+ {
+  "word": "debate",
+  "ipa": "/dɪˈbeɪt/",
+  "pos": "noun",
+  "meaning": "tranh luận",
+  "definition": "An argument, or discussion, usually in an ordered or formal setting, often with more than two people, generally ending with a vote or other decision.",
+  "example": "After a four-hour debate, the committee voted to table the motion.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/debate-us.mp3"
+ },
+ {
+  "word": "despite",
+  "ipa": "/dɪˈspaɪt/",
+  "pos": "noun",
+  "meaning": "mặc dù",
+  "definition": "Disdain, contemptuous feelings, hatred.",
+  "example": "Disdain, contemptuous feelings, hatred.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/despite-us.mp3"
+ },
+ {
+  "word": "dimension",
+  "ipa": "/daɪˈmɛnʃən/",
+  "pos": "noun",
+  "meaning": "kích thước",
+  "definition": "A single aspect of a given thing.",
+  "example": "The dimension of velocity is length divided by time.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/dimension-us.mp3"
+ },
+ {
+  "word": "domestic",
+  "ipa": "/dəˈmɛstɪk/",
+  "pos": "noun",
+  "meaning": "vật nuôi trong nhà ,nội trợ, quốc nội",
+  "definition": "A house servant; a maid; a household worker.",
+  "example": "2005: Bellingham-Whatcom County Commission Against Domestic Violence, Domestic Violence in Whatcom County (read on the Whatcom County website athttps//web.archive.org/web/20060618212243/http://www.co.whatcom.wa.us/boards/dv_whatcom042505.pdf on 20 May 2006) - The number of “verbal domestics” (where law enforcement determines that no assault has occurred and where no arrest is made), decreased significantly.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/domestic-us.mp3"
+ },
+ {
+  "word": "emerge",
+  "ipa": "/iˈmɜːd͡ʒ/",
+  "pos": "verb",
+  "meaning": "nổi lên, hiện ra",
+  "definition": "To come into view.",
+  "example": "He emerged unscathed from the accident.",
+  "audio": ""
+ },
+ {
+  "word": "error",
+  "ipa": "/ˈɛɹə(ɹ)/",
+  "pos": "noun",
+  "meaning": "lỗi",
+  "definition": "The state, quality, or condition of being wrong.",
+  "example": "Remove that line of code and the script should stop erroring there.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/error-us.mp3"
+ },
+ {
+  "word": "ethnic",
+  "ipa": "/ˈɛθ.nɪk/",
+  "pos": "noun",
+  "meaning": "dân tộc",
+  "definition": "An ethnic person, especially a foreigner or member of an immigrant community.",
+  "example": "There are many ethnic Indonesians in the Netherlands",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ethnic-us.mp3"
+ },
+ {
+  "word": "goal",
+  "ipa": "/ɡɒʊl/",
+  "pos": "noun",
+  "meaning": "đích",
+  "definition": "A result that one is attempting to achieve.",
+  "example": "My lifelong goal is to get into a Hollywood movie.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/goal-us.mp3"
+ },
+ {
+  "word": "grant",
+  "ipa": "/ɡɹɑːnt/",
+  "pos": "noun",
+  "meaning": "cho, ban, cấp",
+  "definition": "The act of granting; a bestowing or conferring; concession; allowance; permission.",
+  "example": "I got a grant from the government to study archeology in Egypt.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/grant-us.mp3"
+ },
+ {
+  "word": "hence",
+  "ipa": "/ˈhɛns/",
+  "pos": "adverb",
+  "meaning": "sau đây, kế từ đây; do đó, vì thế",
+  "definition": "From here, from this place, away",
+  "example": "Get thee hence, Satan!",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/hence-us.mp3"
+ },
+ {
+  "word": "hypothesis",
+  "ipa": "/-əsəs/",
+  "pos": "noun",
+  "meaning": "giả thuyết",
+  "definition": "Used loosely, a tentative conjecture explaining an observation, phenomenon or scientific problem that can be tested by further observation, investigation and/or experimentation. As a scientific term of art, see the attached quotation. Compare to theory, and quotation given there.",
+  "example": "Used loosely, a tentative conjecture explaining an observation, phenomenon or scientific problem that can be tested by further observation, investigation and/or experimentation. As a scientific term of art, see the attached quotation. Compare to theory, and quotation given there.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/hypothesis-us.mp3"
+ },
+ {
+  "word": "implicate",
+  "ipa": "/ˈɪmplɪkət/",
+  "pos": "noun",
+  "meaning": "liên quan đến",
+  "definition": "The thing implied.",
+  "example": "The evidence implicates involvement of top management in the scheme.",
+  "audio": ""
+ },
+ {
+  "word": "impose",
+  "ipa": "/ɪmˈpəʊz/",
+  "pos": "verb",
+  "meaning": "áp đặt",
+  "definition": "To establish or apply by authority.",
+  "example": "Congress imposed new tariffs.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/impose-us.mp3"
+ },
+ {
+  "word": "integrate",
+  "ipa": "/ˈɪntəɡɹeɪt/",
+  "pos": "verb",
+  "meaning": "comment",
+  "definition": "To form into one whole; to make entire; to complete; to renew; to restore; to perfect.",
+  "example": "They were keen to integrate their new skills into the performance.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/integrate-uk.mp3"
+ },
+ {
+  "word": "internal",
+  "ipa": "/ɪnˈtɝnəl/",
+  "pos": "adjective",
+  "meaning": "bên trong",
+  "definition": "Inside of something",
+  "example": "We saw the internal compartments.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/internal-us.mp3"
+ },
+ {
+  "word": "investigate",
+  "ipa": "[ɪn.ˈves.tɪ.ɡeɪ̯t]",
+  "pos": "verb",
+  "meaning": "điểu tra, nghiên cứu",
+  "definition": "To inquire into or study in order to ascertain facts or information.",
+  "example": "to investigate the causes of natural phenomena",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/investigate-us.mp3"
+ },
+ {
+  "word": "mechanism",
+  "ipa": "/ˈmɛkənɪzm/",
+  "pos": "noun",
+  "meaning": "thủ pháp",
+  "definition": "(within a machine or machinery) Any mechanical means for the conversion or control of motion, or the transmission or control of power.",
+  "example": "political machine",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/mechanism-us.mp3"
+ },
+ {
+  "word": "obvious",
+  "ipa": "/ˈɒ.vɪəs/",
+  "pos": "adjective",
+  "meaning": "rõ ràng, rành mạch, hiển nhiên",
+  "definition": "Easily discovered, seen, or understood; self-explanatory.",
+  "example": "Easily discovered, seen, or understood; self-explanatory.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/obvious-us.mp3"
+ },
+ {
+  "word": "occupy",
+  "ipa": "/ˈɒkjʊpaɪ/",
+  "pos": "verb",
+  "meaning": "chiếm lĩnh, chiếm giữ, chiếm dụng",
+  "definition": "(of time) To take or use.",
+  "example": "(of time) To take or use.",
+  "audio": ""
+ },
+ {
+  "word": "option",
+  "ipa": "/ˈɒpʃən/",
+  "pos": "noun",
+  "meaning": "tùy chọn",
+  "definition": "One of a set of choices that can be made.",
+  "example": "The new novel was optioned by the film studio, but they'll probably never decide to make a movie from it.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/option-us.mp3"
+ },
+ {
+  "word": "output",
+  "ipa": "/ˈaʊtpʊt/",
+  "pos": "noun",
+  "meaning": "sản xuất; sản phẩm, sản lượng",
+  "definition": "Production; quantity produced, created, or completed.",
+  "example": "The factory increased its output this year.",
+  "audio": ""
+ },
+ {
+  "word": "parallel",
+  "ipa": "/ˈpæɹəˌlɛl/",
+  "pos": "noun",
+  "meaning": "song song, tương đương",
+  "definition": "One of a set of parallel lines.",
+  "example": "The 31st parallel passes through the center of my town.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/parallel-us.mp3"
+ },
+ {
+  "word": "parameter",
+  "ipa": "/pəˈɹæm.ɪ.tə/",
+  "pos": "noun",
+  "meaning": "thông số",
+  "definition": "A value kept constant during an experiment, equation, calculation or similar, but varied over other versions of the experiment, equation, calculation, etc.",
+  "example": "Roughly, a tuple of arguments could be thought of as a vector, whereas a tuple of parameters could be thought of as a covector (i.e., linear functional). When a function is called, a parameter tuple becomes \"bound\" to an argument tuple, allowing the function instance itself to be computed to yield a return value. This would be roughly analogous to applying a covector to a vector (by taking their dot product (or, rather, matrix-product of row vector and column vector)) to obtain a scalar.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/parameter-us.mp3"
+ },
+ {
+  "word": "predict",
+  "ipa": "/pɹɪˈdɪkt/",
+  "pos": "noun",
+  "meaning": "báo trước, tiên đoán, dự báo",
+  "definition": "A prediction.",
+  "example": "A prediction.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/predict-us.mp3"
+ },
+ {
+  "word": "principal",
+  "ipa": "/ˈpɹɪnsəpəl/",
+  "pos": "noun",
+  "meaning": "chính",
+  "definition": "The money originally invested or loaned, on which basis interest and returns are calculated.",
+  "example": "A portion of your mortgage payment goes to reduce the principal, and the rest covers interest.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/principal-us.mp3"
+ },
+ {
+  "word": "prior",
+  "ipa": "/ˈpɹaɪɚ/",
+  "pos": "noun",
+  "meaning": "trước, ưu tiên",
+  "definition": "A high-ranking member of a monastery, usually lower in rank than an abbot.",
+  "example": "I had no prior knowledge you were coming.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/prior-us.mp3"
+ },
+ {
+  "word": "professional",
+  "ipa": "/pɹəˈfɛʃənəl/",
+  "pos": "noun",
+  "meaning": "chuyên nghiệp",
+  "definition": "A person who belongs to a profession",
+  "example": "A person who belongs to a profession",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/professional-us.mp3"
+ },
+ {
+  "word": "promote",
+  "ipa": "/pɹəˈməʊt/",
+  "pos": "verb",
+  "meaning": "thăng chức, thăng cấp",
+  "definition": "To raise (someone) to a more important, responsible, or remunerative job or rank.",
+  "example": "He promoted his clerk to office manager.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/promote-us.mp3"
+ },
+ {
+  "word": "regime",
+  "ipa": "/ɹeɪˈʒiːm/",
+  "pos": "noun",
+  "meaning": "chính phủ",
+  "definition": "Mode of rule or management.",
+  "example": "a prison regime",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/regime-uk.mp3"
+ },
+ {
+  "word": "resolve",
+  "ipa": "/ɹiːˈzɒlv/",
+  "pos": "noun",
+  "meaning": "quyết định, kiên quyết ; giải quyết",
+  "definition": "Determination; will power.",
+  "example": "It took all my resolve to go through with the surgery.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/resolve-1-us.mp3"
+ },
+ {
+  "word": "retain",
+  "ipa": "/ɹɪˈteɪn/",
+  "pos": "verb",
+  "meaning": "giữ lại, nhớ được",
+  "definition": "To keep in possession or use.",
+  "example": "To keep in possession or use.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/retain-us.mp3"
+ },
+ {
+  "word": "series",
+  "ipa": "/ˈsɪə.ɹiːz/",
+  "pos": "noun",
+  "meaning": "dãy, chuỗi",
+  "definition": "A number of things that follow on one after the other or are connected one after the other.",
+  "example": "A series of seemingly inconsequential events led cumulatively to the fall of the company.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/series-us.mp3"
+ },
+ {
+  "word": "status",
+  "ipa": "/ˈstæt.əs/",
+  "pos": "noun",
+  "meaning": "trạng thái",
+  "definition": "A person’s condition, position or standing relative to that of others.",
+  "example": "Superstition is highly correlated with economic status.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/status-us.mp3"
+ },
+ {
+  "word": "stress",
+  "ipa": "/stɹɛs/",
+  "pos": "noun",
+  "meaning": "căng thẳng, ép, làm căng",
+  "definition": "(Cause of) discomfort.",
+  "example": "Go easy on him, he's been under a lot of stress lately.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/stress-us.mp3"
+ },
+ {
+  "word": "subsequent",
+  "ipa": "/ˈsʌbsəkwənt/",
+  "pos": "adjective",
+  "meaning": "tiếp theo",
+  "definition": "Following in time; coming or being after something else at any time, indefinitely.",
+  "example": "Growth was dampened by a softening of the global economy in 2001, but picked up in the subsequent years due to strong growth in China.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/subsequent-us.mp3"
+ },
+ {
+  "word": "sum",
+  "ipa": "/sʌm/",
+  "pos": "noun",
+  "meaning": "tồng, toàn bộ",
+  "definition": "A quantity obtained by addition or aggregation.",
+  "example": "The sum of 3 and 4 is 7.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sum-us.mp3"
+ },
+ {
+  "word": "summary",
+  "ipa": "/ˈsʌməɹi/",
+  "pos": "noun",
+  "meaning": "tóm lược",
+  "definition": "An abstract or a condensed presentation of the substance of a body of material.",
+  "example": "A summary review is in the appendix.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/summary-us.mp3"
+ },
+ {
+  "word": "undertake",
+  "ipa": "/ʌndəˈteɪk/",
+  "pos": "verb",
+  "meaning": "thỏa thuận",
+  "definition": "To take upon oneself; to start, to embark on (a specific task etc.).",
+  "example": "He undertook to exercise more in future.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/undertake-us.mp3"
+ },
+ {
+  "word": "academy",
+  "ipa": "/əˈkæd.ə.mi/",
+  "pos": "noun",
+  "meaning": "viện hàn lâm",
+  "definition": "(usually capitalized) The garden where Plato taught.",
+  "example": "the military academy at West Point; a riding academy; the Academy of Music.; a music academy; a language academy",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/academy-us.mp3"
+ },
+ {
+  "word": "adjust",
+  "ipa": "/əˈdʒʌst/",
+  "pos": "verb",
+  "meaning": "điều chỉnh",
+  "definition": "To modify.",
+  "example": "Morimoto's recipes are adjusted to suit the American palate.",
+  "audio": ""
+ },
+ {
+  "word": "alter",
+  "ipa": "/ˈɑl.tɚ/",
+  "pos": "verb",
+  "meaning": "thay đồi, biến đồi, sửa đồi",
+  "definition": "To change the form or structure of.",
+  "example": "To change the form or structure of.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/alter-us.mp3"
+ },
+ {
+  "word": "amend",
+  "ipa": "/əˈmɛnd/",
+  "pos": "noun",
+  "meaning": "tu chính",
+  "definition": "(usually in the plural) An act of righting a wrong; compensation.",
+  "example": "(usually in the plural) An act of righting a wrong; compensation.",
+  "audio": ""
+ },
+ {
+  "word": "aware",
+  "ipa": "/əˈweːɹ/",
+  "pos": "adjective",
+  "meaning": "nhận thức",
+  "definition": "Vigilant or on one's guard against danger or difficulty.",
+  "example": "Stay aware! Don't let your guard down.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/aware-us.mp3"
+ },
+ {
+  "word": "capacity",
+  "ipa": "/kəˈpæsɪti/",
+  "pos": "noun",
+  "meaning": "năng lực, khả năng tiếp thu, năng suất",
+  "definition": "The ability to hold, receive or absorb",
+  "example": "It was hauling a capacity load.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/capacity-us.mp3"
+ },
+ {
+  "word": "challenge",
+  "ipa": "/ˈtʃæl.əndʒ/",
+  "pos": "noun",
+  "meaning": "thách thức",
+  "definition": "A confrontation; a dare.",
+  "example": "We challenged the boys next door to a game of football.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/challenge-us.mp3"
+ },
+ {
+  "word": "clause",
+  "ipa": "/klɔːz/",
+  "pos": "noun",
+  "meaning": "điều khoản (của hợp đồng hay quy định pháp luật)",
+  "definition": "(grammar) A verb, its necessary grammatical arguments, and any adjuncts affecting them.",
+  "example": "(grammar) A verb, its necessary grammatical arguments, and any adjuncts affecting them.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/clause-us.mp3"
+ },
+ {
+  "word": "compound",
+  "ipa": "/ˈkɒmpaʊnd/",
+  "pos": "noun",
+  "meaning": "hợp thể",
+  "definition": "An enclosure within which workers, prisoners, or soldiers are confined",
+  "example": "An enclosure within which workers, prisoners, or soldiers are confined",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/compound-1-uk.mp3"
+ },
+ {
+  "word": "conflict",
+  "ipa": "/kənˈflɪkt/",
+  "pos": "noun",
+  "meaning": "xung đột, va chạm",
+  "definition": "A clash or disagreement, often violent, between two or more opposing groups or individuals.",
+  "example": "The conflict between the government and the rebels began three years ago.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/conflict-us.mp3"
+ },
+ {
+  "word": "decline",
+  "ipa": "/dɪˈklaɪn/",
+  "pos": "noun",
+  "meaning": "suy sụp, suy tàn",
+  "definition": "Downward movement, fall.",
+  "example": "The dollar has declined rapidly since 2001.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/decline-us.mp3"
+ },
+ {
+  "word": "discrete",
+  "ipa": "/dɪsˈkɹiːt/",
+  "pos": "adjective",
+  "meaning": "rời rạc",
+  "definition": "Separate; distinct; individual; non-continuous.",
+  "example": "a government with three discrete divisions",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/discrete-us.mp3"
+ },
+ {
+  "word": "draft",
+  "ipa": "/dɹæft/",
+  "pos": "noun",
+  "meaning": "bản nháp",
+  "definition": "A current of air, usually coming into a room or vehicle.",
+  "example": "She took a deep draft from the bottle of water.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/draft-us.mp3"
+ },
+ {
+  "word": "enable",
+  "ipa": "/ɪˈneɪbəl/",
+  "pos": "verb",
+  "meaning": "kích hoạt",
+  "definition": "To make somebody able (to do, or to be, something); to give sufficient ability or power to do or to be; to give strength or ability to.",
+  "example": "April 16, 2018, Norimitsu Onishi and Selam Gebrekidan writing in The New York Times, ‘They Eat Money’: How Mandela’s Political Heirs Grow Rich Off Corruption",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/enable-us.mp3"
+ },
+ {
+  "word": "energy",
+  "ipa": "/ˈɛnəd͡ʒi/",
+  "pos": "noun",
+  "meaning": "năng lượng, nghị lực, sinh lực",
+  "definition": "The impetus behind all motion and all activity.",
+  "example": "The impetus behind all motion and all activity.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/energy-us.mp3"
+ },
+ {
+  "word": "enforce",
+  "ipa": "/ɪnˈfɔːs/",
+  "pos": "verb",
+  "meaning": "bắt phải tôn trọng/tuân thủ",
+  "definition": "To keep up, impose or bring into effect something, not necessarily by force.",
+  "example": "The police are there to enforce the law.",
+  "audio": ""
+ },
+ {
+  "word": "entity",
+  "ipa": "/ˈen.tɪ.ti/",
+  "pos": "noun",
+  "meaning": "bộ phận",
+  "definition": "That which has a distinct existence as an individual unit. Often used for organisations which have no physical form.",
+  "example": "The group successfully maintains its tribal entity.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/entity-us.mp3"
+ },
+ {
+  "word": "equivalent",
+  "ipa": "/ɪˈkwɪvələnt/",
+  "pos": "noun",
+  "meaning": "tương đương",
+  "definition": "Anything that is virtually equal to something else, or has the same value, force, etc.",
+  "example": "To burn calories, a thirty-minute jog is equivalent to a couple of hamburgers.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/equivalent-us.mp3"
+ },
+ {
+  "word": "evolve",
+  "ipa": "/ɪˈvɒlv/",
+  "pos": "verb",
+  "meaning": "tiến hóa",
+  "definition": "To move in regular procession through a system.",
+  "example": "to evolve odours",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/evolve-uk.mp3"
+ },
+ {
+  "word": "expand",
+  "ipa": "/ɛkˈspænd/",
+  "pos": "verb",
+  "meaning": "mở rộng, phát triển, nở, giãn ra",
+  "definition": "To change (something) from a smaller form and/or size to a larger one; to spread out or lay open.",
+  "example": "You can expand this compact umbrella to cover a large table.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/expand-uk.mp3"
+ },
+ {
+  "word": "expose",
+  "ipa": "/ɪkˈspəʊz/",
+  "pos": "verb",
+  "meaning": "trưng bày, phơi bày",
+  "definition": "To reveal, uncover, make visible, bring to light, introduce to.",
+  "example": "To reveal, uncover, make visible, bring to light, introduce to.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/expose-us.mp3"
+ },
+ {
+  "word": "external",
+  "ipa": "/əksˈtɜːnəl/",
+  "pos": "noun",
+  "meaning": "bên ngoài",
+  "definition": "(chiefly in the plural) The exterior; outward features or appearances.",
+  "example": "This building has some external pipework.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/external-us.mp3"
+ },
+ {
+  "word": "facilitate",
+  "ipa": "/fəˈsɪləteɪt/",
+  "pos": "verb",
+  "meaning": "điều phối",
+  "definition": "To make easy or easier.",
+  "example": "To make easy or easier.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/facilitate-us.mp3"
+ },
+ {
+  "word": "fundamental",
+  "ipa": "/ˌfʌndəˈmɛntəl/",
+  "pos": "noun",
+  "meaning": "cơ bản, cơ sở, chủ yếu",
+  "definition": "(usually in the plural) A leading or primary principle, rule, law, or article, which serves as the groundwork of a system; an essential part",
+  "example": "one of the fundamentals of linear algebra",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/fundamental-us.mp3"
+ },
+ {
+  "word": "generate",
+  "ipa": "/ˈdʒɛn.əɹ.eɪt/",
+  "pos": "verb",
+  "meaning": "tạo ra",
+  "definition": "To bring into being; give rise to.",
+  "example": "The discussion generated an uproar.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/generate-us.mp3"
+ },
+ {
+  "word": "generation",
+  "ipa": "/ˌd͡ʒɛnəˈɹeɪʃən/",
+  "pos": "noun",
+  "meaning": "thế hệ",
+  "definition": "The fact of creating something, or bringing something into being; production, creation.",
+  "example": "This is the book of the generations of Adam - Genesis 5:1",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/generation-us.mp3"
+ },
+ {
+  "word": "image",
+  "ipa": "/ˈɪmɪd͡ʒ/",
+  "pos": "noun",
+  "meaning": "hình ảnh",
+  "definition": "An optical or other representation of a real object; a graphic; a picture.",
+  "example": "The Bible forbids the worship of graven images.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/image-us.mp3"
+ },
+ {
+  "word": "liberal",
+  "ipa": "/ˈlɪbɹəl/",
+  "pos": "noun",
+  "meaning": "tự do",
+  "definition": "One with liberal views, supporting individual liberty (see Wikipedia's article on Liberalism).",
+  "example": "1983, David Leslie Wagner, The Seven liberal arts in the Middle Ages",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/liberal-us.mp3"
+ },
+ {
+  "word": "licence",
+  "ipa": "/ˈlaɪsəns/",
+  "pos": "noun",
+  "meaning": "bằng, chứng chỉ",
+  "definition": "A legal document giving official permission to do something; a permit.",
+  "example": "In order to enter the building, I need to show my license.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/licence-au.mp3"
+ },
+ {
+  "word": "logic",
+  "ipa": "/ˈlɒdʒɪk/",
+  "pos": "noun",
+  "meaning": "lô gic",
+  "definition": "A method of human thought that involves thinking in a linear, step-by-step manner about how a problem can be solved. Logic is the basis of many principles including the scientific method.",
+  "example": "It's hard to work out his system of logic.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/logic-us.mp3"
+ },
+ {
+  "word": "margin",
+  "ipa": "/ˈmɑːdʒɪn/",
+  "pos": "noun",
+  "meaning": "mép lề",
+  "definition": "The edge of the paper, typically left blank when printing but sometimes used for annotations etc.",
+  "example": "The edge of the paper, typically left blank when printing but sometimes used for annotations etc.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/margin-us.mp3"
+ },
+ {
+  "word": "medical",
+  "ipa": "/ˈmɛdɪkl̩/",
+  "pos": "noun",
+  "meaning": "y khoa",
+  "definition": "A medical examination.",
+  "example": "You'll have to get a medical before you apply for that job.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/medical-us.mp3"
+ },
+ {
+  "word": "mental",
+  "ipa": "/ˈmɛntəl/",
+  "pos": "adjective",
+  "meaning": "trí tuệ, tri óc; mất trí",
+  "definition": "Of or relating to the mind or an intellectual process.",
+  "example": "He is the most mental freshman I've seen yet.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/mental-us.mp3"
+ },
+ {
+  "word": "modify",
+  "ipa": "/ˈmɒdɪfaɪ/",
+  "pos": "verb",
+  "meaning": "điều chỉnh",
+  "definition": "To change part of.",
+  "example": "To change part of.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/modify-us.mp3"
+ },
+ {
+  "word": "monitor",
+  "ipa": "/ˈmɒnɨtə/",
+  "pos": "noun",
+  "meaning": "màn hình",
+  "definition": "Someone who watches over something; a person in charge of something or someone.",
+  "example": "The camp monitors look after the children during the night, when the teachers are asleep.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/monitor-uk.mp3"
+ },
+ {
+  "word": "network",
+  "ipa": "/nɛtwɜːk/",
+  "pos": "noun",
+  "meaning": "mạng lưới, hệ thống",
+  "definition": "A fabric or structure of fibrous elements attached to each other at regular intervals.",
+  "example": "A network of roads crisscrossed the country.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/network-us.mp3"
+ },
+ {
+  "word": "notion",
+  "ipa": "/ˈnəʊʃən/",
+  "pos": "noun",
+  "meaning": "khái niệm",
+  "definition": "Mental apprehension of whatever may be known, thought, or imagined; idea, concept.",
+  "example": "Yankee notions",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/notion-us.mp3"
+ },
+ {
+  "word": "objective",
+  "ipa": "/ɒbˈd͡ʒɛk.tɪv/",
+  "pos": "noun",
+  "meaning": "khách quan",
+  "definition": "A material object that physically exists.",
+  "example": "A material object that physically exists.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/objective-us.mp3"
+ },
+ {
+  "word": "orient",
+  "ipa": "/ˈɔː.ɹɪ.ənt/",
+  "pos": "proper noun",
+  "meaning": "phương đông",
+  "definition": "Usually preceded by the: a region or a part of the world to the east of a certain place; countries of Asia, the East (especially East Asia).",
+  "example": "The workers oriented all the signs to face the road.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/orient-uk.mp3"
+ },
+ {
+  "word": "perspective",
+  "ipa": "/pɚˈspɛktɪv/",
+  "pos": "noun",
+  "meaning": "góc nhìn cá nhân",
+  "definition": "A view, vista or outlook.",
+  "example": "a perspective drawing",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/perspective-us.mp3"
+ },
+ {
+  "word": "precise",
+  "ipa": "/pɹɪˈsaɪs/",
+  "pos": "verb",
+  "meaning": "rõ ràng, chính xác; tỉ mỉ, kỹ tính",
+  "definition": "(NNES or European Union documents) To make or render precise; to specify.",
+  "example": "(NNES or European Union documents) To make or render precise; to specify.",
+  "audio": ""
+ },
+ {
+  "word": "prime",
+  "ipa": "/pɹaɪ̯m/",
+  "pos": "noun",
+  "meaning": "xuất sắc",
+  "definition": "The first hour of daylight; the first canonical hour.",
+  "example": "3 is a prime.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/prime-1-uk.mp3"
+ },
+ {
+  "word": "psychology",
+  "ipa": "/saɪˈkɒlədʒɪ/",
+  "pos": "noun",
+  "meaning": "tâm lý",
+  "definition": "The study of the human mind.",
+  "example": "The study of the human mind.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/psychology-us.mp3"
+ },
+ {
+  "word": "pursue",
+  "ipa": "/pəˈʃu/",
+  "pos": "verb",
+  "meaning": "đuổi theo, đuổi bắt",
+  "definition": "To follow urgently, originally with intent to capture or harm; to chase.",
+  "example": "Her rival pursued a quite different course.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/pursue-us.mp3"
+ },
+ {
+  "word": "ratio",
+  "ipa": "/ˈɹeɪ.ʃi.əʊ/",
+  "pos": "noun",
+  "meaning": "tỉ lệ",
+  "definition": "A number representing a comparison between two named things.",
+  "example": "The schoolchildren ganged up to ratio the school catering over its shamefully undemocratic inclusion of vegetables in meals.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ratio-us.mp3"
+ },
+ {
+  "word": "revenue",
+  "ipa": "/ˈɹɛvənjuː/",
+  "pos": "noun",
+  "meaning": "doanh thu",
+  "definition": "The income returned by an investment.",
+  "example": "The income returned by an investment.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/revenue-us.mp3"
+ },
+ {
+  "word": "stable",
+  "ipa": "/ˈsteɪ.bəɫ/",
+  "pos": "noun",
+  "meaning": "ổn định",
+  "definition": "A building, wing or dependency set apart and adapted for lodging and feeding (and training) animals with hoofs, especially horses.",
+  "example": "There were stalls for fourteen horses in the squire's stables.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/stable-uk.mp3"
+ },
+ {
+  "word": "substitute",
+  "ipa": "/ˈsʌbstɪtjut/",
+  "pos": "noun",
+  "meaning": "các sản phẩm thay thế",
+  "definition": "A replacement or stand-in for something that achieves a similar result or purpose.",
+  "example": "I had no shallots so I substituted onion.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/substitute-us.mp3"
+ },
+ {
+  "word": "sustain",
+  "ipa": "/səˈsteɪn/",
+  "pos": "noun",
+  "meaning": "duy trì",
+  "definition": "A mechanism which can be used to hold a note, as the right pedal on a piano.",
+  "example": "The city came under sustained attack by enemy forces.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sustain-us.mp3"
+ },
+ {
+  "word": "symbol",
+  "ipa": "/ˈsɪmbəl/",
+  "pos": "noun",
+  "meaning": "ký hiệu",
+  "definition": "A character or glyph representing an idea, concept or object.",
+  "example": "$ is the symbol for dollars in the US and some other countries.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/symbol-us.mp3"
+ },
+ {
+  "word": "transit",
+  "ipa": "/ˈtɹæn.sɪt/",
+  "pos": "noun",
+  "meaning": "quá cảnh",
+  "definition": "The act of passing over, across, or through something.",
+  "example": "the transit of goods through a country",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/transit-us.mp3"
+ },
+ {
+  "word": "trend",
+  "ipa": "/tɹɛnd/",
+  "pos": "noun",
+  "meaning": "xu hướng, chiểu hướng",
+  "definition": "An inclination in a particular direction.",
+  "example": "the trend of a coastline",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/trend-uk.mp3"
+ },
+ {
+  "word": "version",
+  "ipa": "/ˈvɜːʃən/",
+  "pos": "noun",
+  "meaning": "phiên bản",
+  "definition": "A specific form or variation of something.",
+  "example": "It's only in the King James Version of the Bible.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/version-us.mp3"
+ },
+ {
+  "word": "welfare",
+  "ipa": "/ˈwɛlˌfɛə/",
+  "pos": "noun",
+  "meaning": "phúc lợi",
+  "definition": "Health, safety, happiness and prosperity; well-being in any respect.",
+  "example": "welfaring the poor",
+  "audio": ""
+ },
+ {
+  "word": "whereas",
+  "ipa": "/weəɹˈæz/",
+  "pos": "noun",
+  "meaning": "nhưng ngược lại",
+  "definition": "A clause, as in legal documents, stating whereas.",
+  "example": "He came first in the race, whereas his brother came last.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/whereas-us.mp3"
+ },
+ {
+  "word": "abstract",
+  "ipa": "/ˈæbˌstɹækt/",
+  "pos": "noun",
+  "meaning": "trìu tượng;khó hiểu;lý thuyết;thực tế;bản tóm tắt;ý niệm trừu tượng;tác phẩm nghệ thuật trừu tượng;trừu tượng hóa;làm đãng trí;rút ra;chiết ra;tách ra;lấy trộm;ăn cắp",
+  "definition": "An abridgement or summary of a longer publication.",
+  "example": "He was wholly abstracted by other objects.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/abstract-uk.mp3"
+ },
+ {
+  "word": "accurate",
+  "ipa": "/ˈæk.jə.ɹɪt/",
+  "pos": "adjective",
+  "meaning": "chính xác, đúng đắn&#10;",
+  "definition": "Telling the truth or giving a true result; exact; not defective or faulty",
+  "example": "accurate knowledge",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/accurate-us.mp3"
+ },
+ {
+  "word": "acknowledge",
+  "ipa": "/əkˈnɒ.lɪdʒ/",
+  "pos": "verb",
+  "meaning": "công nhận",
+  "definition": "To admit the knowledge of; to recognize as a fact or truth; to declare one's belief in",
+  "example": "to acknowledge the being of a god",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/acknowledge-us.mp3"
+ },
+ {
+  "word": "allocate",
+  "ipa": "/ˈæl.ə.keɪt/",
+  "pos": "verb",
+  "meaning": "trợ cấp",
+  "definition": "To set aside for a purpose.",
+  "example": "The bulk of K–12 education funds are allocated to school districts that in turn pay for the cost of operating schools.",
+  "audio": ""
+ },
+ {
+  "word": "assign",
+  "ipa": "/əˈsaɪn/",
+  "pos": "noun",
+  "meaning": "gán",
+  "definition": "An assignee.",
+  "example": "to assign a day for trial",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/assign-us.mp3"
+ },
+ {
+  "word": "attach",
+  "ipa": "/əˈtætʃ/",
+  "pos": "verb",
+  "meaning": "gắn, dán, trói, buộc",
+  "definition": "To fasten, to join to (literally and figuratively).",
+  "example": "An officer is attached to a certain regiment, company, or ship.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/attach-uk.mp3"
+ },
+ {
+  "word": "author",
+  "ipa": "/ˈɔː.θə/",
+  "pos": "noun",
+  "meaning": "tác giả",
+  "definition": "The originator or creator of a work, especially of a literary composition.",
+  "example": "Have you read any Corinthian authors?",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/author-us.mp3"
+ },
+ {
+  "word": "bond",
+  "ipa": "/bɒnd/",
+  "pos": "noun",
+  "meaning": "nối",
+  "definition": "Evidence of a long-term debt, by which the bond issuer (the borrower) is obliged to pay interest when due, and repay the principal at maturity, as specified on the face of the bond certificate. The rights of the holder are specified in the bond indenture, which contains the legal terms and conditions under which the bond was issued. Bonds are available in two forms: registered bonds, and bearer bonds.",
+  "example": "Investors face a quandary. Cash offers a return of virtually zero in many developed countries; government-bond yields may have risen in recent weeks but they are still unattractive. Equities have suffered two big bear markets since 2000 and are wobbling again. It is hardly surprising that pension funds, insurers and endowments are searching for new sources of return.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/bond-us.mp3"
+ },
+ {
+  "word": "brief",
+  "ipa": "/bɹiːf/",
+  "pos": "noun",
+  "meaning": "ngắn, gọn, vắn tắt",
+  "definition": "A writ summoning one to answer to any action.",
+  "example": "We got a news brief.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/brief-us.mp3"
+ },
+ {
+  "word": "capable",
+  "ipa": "/ˈkeɪpəbl̩/",
+  "pos": "adjective",
+  "meaning": "có năng lực; có khả năng",
+  "definition": "Able and efficient; having the ability needed for a specific task; having the disposition to do something; permitting or being susceptible to something.",
+  "example": "As everyone knew, he was capable of violence when roused.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/capable-us.mp3"
+ },
+ {
+  "word": "cite",
+  "ipa": "/saɪt/",
+  "pos": "verb",
+  "meaning": "dẫn chứng",
+  "definition": "To quote; to repeat, as a passage from a book, or the words of another.",
+  "example": "To quote; to repeat, as a passage from a book, or the words of another.",
+  "audio": ""
+ },
+ {
+  "word": "cooperate",
+  "ipa": "/koʊˈɒpəɹeɪt/",
+  "pos": "verb",
+  "meaning": "///",
+  "definition": "To work or act together, especially for a common purpose or benefit.",
+  "example": "To work or act together, especially for a common purpose or benefit.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/cooperate-us.mp3"
+ },
+ {
+  "word": "discriminate",
+  "ipa": "/dɪsˈkɹɪmɪneɪt/",
+  "pos": "verb",
+  "meaning": "phân biệt khác nhau, tách ra",
+  "definition": "To make distinctions.",
+  "example": "The law prohibits discriminating against people based on their skin color.",
+  "audio": ""
+ },
+ {
+  "word": "display",
+  "ipa": "/dɪsˈpleɪ/",
+  "pos": "noun",
+  "meaning": "màn hình",
+  "definition": "A show or spectacle.",
+  "example": "The trapeze artist put on an amazing acrobatic display.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/display-us.mp3"
+ },
+ {
+  "word": "diverse",
+  "ipa": "/daɪˈvɜːs/",
+  "pos": "adjective",
+  "meaning": "phong phú",
+  "definition": "Consisting of many different elements; various.",
+  "example": "Idris Elba was a diverse hire for the franchise",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/diverse-us.mp3"
+ },
+ {
+  "word": "domain",
+  "ipa": "/dəʊˈmeɪn/",
+  "pos": "noun",
+  "meaning": "miền",
+  "definition": "A geographic area owned or controlled by a single person or organization.",
+  "example": "The king ruled his domain harshly.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/domain-uk.mp3"
+ },
+ {
+  "word": "edit",
+  "ipa": "/ˈɛdɪt/",
+  "pos": "noun",
+  "meaning": "sửa",
+  "definition": "A change to the text of a document.",
+  "example": "He edits the Chronicle.",
+  "audio": ""
+ },
+ {
+  "word": "enhance",
+  "ipa": "/ɪnˈhɑːns/",
+  "pos": "verb",
+  "meaning": "cải tiến",
+  "definition": "To lift, raise up.",
+  "example": "A debt enhances rapidly by compound interest.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/enhance-us.mp3"
+ },
+ {
+  "word": "estate",
+  "ipa": "/ɪsˈteɪt/",
+  "pos": "noun",
+  "meaning": "tài sản, di sản, bất động sản",
+  "definition": "The collective property and liabilities of someone, especially a deceased person.",
+  "example": "an estate diamond; estate jewelry",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/estate-us.mp3"
+ },
+ {
+  "word": "exceed",
+  "ipa": "/ɪkˈsiːd/",
+  "pos": "verb",
+  "meaning": "quá",
+  "definition": "To be larger, greater than (something).",
+  "example": "The company's 2005 revenue exceeds that of 2004.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/exceed-uk.mp3"
+ },
+ {
+  "word": "expert",
+  "ipa": "/ˈɛkspəːt/",
+  "pos": "noun",
+  "meaning": "thạo",
+  "definition": "A person with extensive knowledge or ability in a given subject.",
+  "example": "We called in several experts on the subject, but they couldn't reach an agreement.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/expert-us.mp3"
+ },
+ {
+  "word": "explicit",
+  "ipa": "/ɪkˈsplɪsɪt/",
+  "pos": "adjective",
+  "meaning": "rõ ràng",
+  "definition": "Very specific, clear, or detailed.",
+  "example": "I gave explicit instructions for him to stay here, but he followed me, anyway.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/explicit-us.mp3"
+ },
+ {
+  "word": "federal",
+  "ipa": "/ˈfɛdəɹəl/",
+  "pos": "noun",
+  "meaning": "liên bang",
+  "definition": "A law-enforcement official of the FBI; a federal agent.",
+  "example": "A law-enforcement official of the FBI; a federal agent.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/federal-us.mp3"
+ },
+ {
+  "word": "fee",
+  "ipa": "/fiː/",
+  "pos": "noun",
+  "meaning": "tiền thù lao, học phí",
+  "definition": "(feudal law) A right to the use of a superior's land, as a stipend for services to be performed; also, the land so held; a fief.",
+  "example": "(feudal law) A right to the use of a superior's land, as a stipend for services to be performed; also, the land so held; a fief.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/fee-us.mp3"
+ },
+ {
+  "word": "flexible",
+  "ipa": "/ˈflɛk.sə.bəl/",
+  "pos": "noun",
+  "meaning": "linh hoạt",
+  "definition": "Something that is flexible.",
+  "example": "This was a principle more flexible to their purpose. -Rogers.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/flexible-us.mp3"
+ },
+ {
+  "word": "furthermore",
+  "ipa": "/ˈfɜː(ɹ).ðə(ɹ).mɔː(ɹ)/",
+  "pos": "adverb",
+  "meaning": "hơn nữa",
+  "definition": "In addition; besides; what's more; used to denote additional information.",
+  "example": "He skillfully took charge of the event, and furthermore, he stayed late after it to clean up.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/furthermore-us.mp3"
+ },
+ {
+  "word": "gender",
+  "ipa": "/ˈdʒɛndə/",
+  "pos": "noun",
+  "meaning": "giới tính",
+  "definition": "Class; kind.",
+  "example": "The effect of the medication is dependent upon age, gender, and other factors.",
+  "audio": ""
+ },
+ {
+  "word": "ignorant",
+  "ipa": "/ˈɪɡnəɹənt/",
+  "pos": "noun",
+  "meaning": "ngu dốt",
+  "definition": "One who is ignorant.",
+  "example": "His manner was at best off-hand, at worst totally ignorant.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ignorant-us.mp3"
+ },
+ {
+  "word": "incentive",
+  "ipa": "/ɪnˈsɛntɪv/",
+  "pos": "noun",
+  "meaning": "gia tăng",
+  "definition": "Something that motivates, rouses, or encourages.",
+  "example": "I have no incentive to do housework right now.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/incentive-uk.mp3"
+ },
+ {
+  "word": "incorporate",
+  "ipa": "/ɪŋˈkɔɹpɚe(ɪ)t/",
+  "pos": "verb",
+  "meaning": "kết hợp",
+  "definition": "To include (something) as a part.",
+  "example": "The design of his house incorporates a spiral staircase.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/incorporate-ca.mp3"
+ },
+ {
+  "word": "index",
+  "ipa": "/ˈɪndɛks/",
+  "pos": "noun",
+  "meaning": "chỉ số",
+  "definition": "An alphabetical listing of items and their location.",
+  "example": "The index of a book lists words or expressions and the pages of the book upon which they are to be found.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/index-us.mp3"
+ },
+ {
+  "word": "inhibit",
+  "ipa": "/ɪnˈhɪbɪt/",
+  "pos": "verb",
+  "meaning": "ức chế",
+  "definition": "To hold in or hold back; to keep in check; restrain.",
+  "example": "To hold in or hold back; to keep in check; restrain.",
+  "audio": ""
+ },
+ {
+  "word": "input",
+  "ipa": "/ˈɪnpʊt/",
+  "pos": "noun",
+  "meaning": "đầu vào",
+  "definition": "The act or process of putting in; infusion.",
+  "example": "The user inputs his date of birth and the computer displays his age.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/input-uk.mp3"
+ },
+ {
+  "word": "instruct",
+  "ipa": "/ˌɪnˈstɹʌkt/",
+  "pos": "noun",
+  "meaning": "dạy",
+  "definition": "Instruction.",
+  "example": "Listen carefully when someone instructs you how to assemble the furniture.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/instruct-us.mp3"
+ },
+ {
+  "word": "intelligent",
+  "ipa": "/ɪnˈtɛlɪd͡ʒənt/",
+  "pos": "adjective",
+  "meaning": "thông minh; nhanh trí",
+  "definition": "Of high or especially quick cognitive capacity, bright.",
+  "example": "The engineer had a very intelligent design proposal for the new car.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/intelligent-us.mp3"
+ },
+ {
+  "word": "interval",
+  "ipa": "/ˈɪntəvəl/",
+  "pos": "noun",
+  "meaning": "khoảng thời gian",
+  "definition": "A distance in space.",
+  "example": "the interval between contractions during childbirth",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/interval-us.mp3"
+ },
+ {
+  "word": "lecture",
+  "ipa": "/ˈlɛk.t͡ʃə/",
+  "pos": "noun",
+  "meaning": "bài diễn thuyết",
+  "definition": "A spoken lesson or exposition, usually delivered to a group.",
+  "example": "During class today the professor delivered an interesting lecture.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/lecture-us.mp3"
+ },
+ {
+  "word": "migrate",
+  "ipa": "/maɪ.ˈɡɹeɪt/",
+  "pos": "verb",
+  "meaning": "di chuyển",
+  "definition": "To relocate periodically from one region to another, usually according to the seasons.",
+  "example": "Twice a year the Minnesotans migrate from their state to the Gulf of Mexico.",
+  "audio": ""
+ },
+ {
+  "word": "minimum",
+  "ipa": "/ˈmɪn.ɪ.məm/",
+  "pos": "noun",
+  "meaning": "tối thiếu; số lượng tối thiếu, mức tối thiếu",
+  "definition": "The lowest limit.",
+  "example": "We need a minimum of three staff members on duty at all time.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/minimum-us.mp3"
+ },
+ {
+  "word": "ministry",
+  "ipa": "/ˈmɪnɪstɹi/",
+  "pos": "noun",
+  "meaning": "bộ",
+  "definition": "Government department, at the administrative level normally headed by a minister (or equivalent rank, e.g. secretary of state), who holds it as portfolio, especially in a constitutional monarchy, but also as a polity",
+  "example": "She works for the ministry of finance.",
+  "audio": ""
+ },
+ {
+  "word": "motive",
+  "ipa": "/ˈməʊtɪv/",
+  "pos": "noun",
+  "meaning": "động cơ",
+  "definition": "An idea or communication that makes one want to act, especially from spiritual sources; a divine prompting.",
+  "example": "No-one could understand why she had hidden the shovel; her motives were obscure at best.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/motive-us.mp3"
+ },
+ {
+  "word": "neutral",
+  "ipa": "/ˈnjuːtɹəl/",
+  "pos": "noun",
+  "meaning": "trung lập",
+  "definition": "A nonaligned state, or a member of such a state.",
+  "example": "I am neutral regarding the issue of gay marriage.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/neutral-us.mp3"
+ },
+ {
+  "word": "nevertheless",
+  "ipa": "/ˈnɛvəðəlɛs/",
+  "pos": "adverb",
+  "meaning": "tuy nhiên, tuy thế mà",
+  "definition": "In spite of what preceded; yet.",
+  "example": "In spite of what preceded; yet.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/nevertheless-uk.mp3"
+ },
+ {
+  "word": "overseas",
+  "ipa": "/ˌəʊvəˈsiːz/",
+  "pos": "adjective",
+  "meaning": "nước ngoài",
+  "definition": "Abroad.",
+  "example": "Overseas branches of the company are doing well.",
+  "audio": ""
+ },
+ {
+  "word": "precede",
+  "ipa": "/pɹiːˈsiːd/",
+  "pos": "noun",
+  "meaning": "xảy ra trước",
+  "definition": "Brief editorial preface (usually to an article or essay)",
+  "example": "Cultural genocide precedes physical genocide.",
+  "audio": ""
+ },
+ {
+  "word": "presume",
+  "ipa": "/pɹɪˈzjuːm/",
+  "pos": "verb",
+  "meaning": "áp suất",
+  "definition": "With infinitive object: to be so presumptuous as (to do something) without proper authority or permission.",
+  "example": "I wouldn't presume to tell him how to do his job.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/presume-us.mp3"
+ },
+ {
+  "word": "rational",
+  "ipa": "/ˈɹæʃ(ə)nəl/",
+  "pos": "noun",
+  "meaning": "dựa theo lý trí",
+  "definition": "A rational number: a number that can be expressed as the quotient of two integers.",
+  "example": "The quotient of two rationals is again a rational.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/rational-us.mp3"
+ },
+ {
+  "word": "recover",
+  "ipa": "/ɹɪˈkʌvə/",
+  "pos": "noun",
+  "meaning": "lấy lại, giành lại",
+  "definition": "Recovery.",
+  "example": "After days of inquiries, he finally recovered his lost wallet.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/recover-1-us.mp3"
+ },
+ {
+  "word": "reveal",
+  "ipa": "/ɹəˈviːl/",
+  "pos": "noun",
+  "meaning": "bộc lộ, biếu lộ, tiết lộ; phát hiện, khám phá",
+  "definition": "The outer side of a window or door frame; the jamb.",
+  "example": "The comedian had been telling us about his sleep being disturbed by noise. Then came the reveal: he was sleeping on a bed in a department store.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/reveal-us.mp3"
+ },
+ {
+  "word": "scope",
+  "ipa": "/ˈskoʊp/",
+  "pos": "noun",
+  "meaning": "phạm vi",
+  "definition": "The breadth, depth or reach of a subject; a domain.",
+  "example": "the scope of an adverb",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/scope-us.mp3"
+ },
+ {
+  "word": "subsidy",
+  "ipa": "/ˈsʌbsɨdi/",
+  "pos": "noun",
+  "meaning": "trợ cấp",
+  "definition": "Financial support or assistance, such as a grant.",
+  "example": "Manufacturing firms are supported by government subsidies in some countries.",
+  "audio": ""
+ },
+ {
+  "word": "tape",
+  "ipa": "/teɪ̯p/",
+  "pos": "noun",
+  "meaning": "băng dán",
+  "definition": "Flexible material in a roll with a sticky surface on one or both sides; adhesive tape.",
+  "example": "Hand me some tape. I need to fix a tear in this paper.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/tape-us.mp3"
+ },
+ {
+  "word": "trace",
+  "ipa": "/tɹeɪs/",
+  "pos": "noun",
+  "meaning": "phát hiện",
+  "definition": "An act of tracing.",
+  "example": "Your cell phone company can put a trace on your line.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/trace-us.mp3"
+ },
+ {
+  "word": "transform",
+  "ipa": "/tɹænzˈfɔːm/",
+  "pos": "noun",
+  "meaning": "thay đổi",
+  "definition": "An operation (often an integration) that converts one function into another.",
+  "example": "The alchemists sought to transform lead into gold.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/transform-us.mp3"
+ },
+ {
+  "word": "underlie",
+  "ipa": "/ˌʌn.də(ɹ)ˈlaɪ/",
+  "pos": "verb",
+  "meaning": "nằm bên dưới",
+  "definition": "To lie in a position directly beneath.",
+  "example": "A stratum of clay underlies the surface gravel.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/underlie-uk.mp3"
+ },
+ {
+  "word": "adult",
+  "ipa": "/əˈdʌlt/",
+  "pos": "noun",
+  "meaning": "trưởng thành",
+  "definition": "A fully grown human or animal.",
+  "example": "an adult human, animal, or plant",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/adult-us.mp3"
+ },
+ {
+  "word": "aid",
+  "ipa": "/eɪd/",
+  "pos": "noun",
+  "meaning": "sự giúp đỡ",
+  "definition": "Help; assistance; succor, relief.",
+  "example": "He came to my aid when I was foundering.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/aid-us.mp3"
+ },
+ {
+  "word": "channel",
+  "ipa": "/ˈtʃænəl/",
+  "pos": "noun",
+  "meaning": "kênh (tv, radio), eo biến",
+  "definition": "The physical confine of a river or slough, consisting of a bed and banks.",
+  "example": "The water coming out of the waterwheel created a standing wave in the channel.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/channel-us.mp3"
+ },
+ {
+  "word": "chemical",
+  "ipa": "/ˈkɛmɪkəl/",
+  "pos": "noun",
+  "meaning": "hóa chất",
+  "definition": "Any specific chemical element or chemical compound or alloy.",
+  "example": "Any specific chemical element or chemical compound or alloy.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/chemical-us.mp3"
+ },
+ {
+  "word": "classic",
+  "ipa": "/ˈklæ.sɪk/",
+  "pos": "noun",
+  "meaning": "cổ điển, kinh điển",
+  "definition": "A perfect and/or early example of a particular style.",
+  "example": "Users who dislike the new visual layout can return to classic mode.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/classic-uk.mp3"
+ },
+ {
+  "word": "comprise",
+  "ipa": "/kəmˈpɹaɪz/",
+  "pos": "verb",
+  "meaning": "bao gồm",
+  "definition": "To be made up of; to consist of (especially a comprehensive list of parts).",
+  "example": "The parts are comprised by the whole.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/comprise-us.mp3"
+ },
+ {
+  "word": "confirm",
+  "ipa": "/kənˈfɜːm/",
+  "pos": "verb",
+  "meaning": "xác nhận, chứng thực",
+  "definition": "To strengthen; to make firm or resolute.",
+  "example": "To strengthen; to make firm or resolute.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/confirm-us.mp3"
+ },
+ {
+  "word": "contrary",
+  "ipa": "/ˈkɒntɹəɹi/",
+  "pos": "noun",
+  "meaning": "trái ngược",
+  "definition": "The opposite.",
+  "example": "contrary winds",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/contrary-us.mp3"
+ },
+ {
+  "word": "convert",
+  "ipa": "/ˈkɒn.vəːt/",
+  "pos": "noun",
+  "meaning": "chuyển đổi",
+  "definition": "A person who has converted to a religion.",
+  "example": "They were all converts to Islam.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/convert-us.mp3"
+ },
+ {
+  "word": "couple",
+  "ipa": "/ˈkʌpəl/",
+  "pos": "noun",
+  "meaning": "đôi, cặp; đôi vợ chồng, cặp nam nữ",
+  "definition": "Two partners in a romantic or sexual relationship.",
+  "example": "I've coupled our system to theirs.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/couple-us.mp3"
+ },
+ {
+  "word": "decade",
+  "ipa": "/dəˈkeɪd/",
+  "pos": "noun",
+  "meaning": "thập kỷ",
+  "definition": "A group, set, or series of ten , particularly:",
+  "example": "a decade of soldiers",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/decade-us.mp3"
+ },
+ {
+  "word": "definite",
+  "ipa": "/ˈdɛfɪnɪt/",
+  "pos": "noun",
+  "meaning": "xác định, định rõ",
+  "definition": "(grammar) A word or phrase that designates a specified or identified person or entity.",
+  "example": "definite dimensions; a definite measure; a definite period or interval",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/definite-us.mp3"
+ },
+ {
+  "word": "deny",
+  "ipa": "/dɪˈnaɪ/",
+  "pos": "verb",
+  "meaning": "từ chối, phản đối",
+  "definition": "To disallow or reject.",
+  "example": "I wanted to go to the party, but I was denied.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/deny-us.mp3"
+ },
+ {
+  "word": "differentiate",
+  "ipa": "/dɪf.əˈɹɛn.ʃi.eɪt/",
+  "pos": "noun",
+  "meaning": "comment",
+  "definition": "Something that has been differentiated or stratified.",
+  "example": "Something that has been differentiated or stratified.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/differentiate-us.mp3"
+ },
+ {
+  "word": "dispose",
+  "ipa": "/dɪˈspəʊz/",
+  "pos": "noun",
+  "meaning": "sắp xếp",
+  "definition": "The disposal or management of something.",
+  "example": "I dispose of my trash in the garbage can.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/dispose-us.mp3"
+ },
+ {
+  "word": "dynamic",
+  "ipa": "/daɪˈnæ.mɪk/",
+  "pos": "noun",
+  "meaning": "động",
+  "definition": "A characteristic or manner of an interaction; a behavior.",
+  "example": "Watch the dynamic between the husband and wife when they disagree.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/dynamic-us.mp3"
+ },
+ {
+  "word": "eliminate",
+  "ipa": "/ɪˈlɪməneɪt/",
+  "pos": "verb",
+  "meaning": "loại",
+  "definition": "To completely remove, get rid of, put an end to.",
+  "example": "a ruthless mobster who eliminated his enemies",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/eliminate-au.mp3"
+ },
+ {
+  "word": "empirical",
+  "ipa": "/ɪmˈpɪɹɪkəl/",
+  "pos": "adjective",
+  "meaning": "thực nghiệm",
+  "definition": "Pertaining to or based on experience.",
+  "example": "Pertaining to or based on experience.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/empirical-us.mp3"
+ },
+ {
+  "word": "equip",
+  "ipa": "/ɪˈkwɪp/",
+  "pos": "verb",
+  "meaning": "trang bị",
+  "definition": "To supply with something necessary in order to carry out a specific action or task; to provide with (e.g. weapons, provisions, munitions, rigging)",
+  "example": "To supply with something necessary in order to carry out a specific action or task; to provide with (e.g. weapons, provisions, munitions, rigging)",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/equip-uk.mp3"
+ },
+ {
+  "word": "finite",
+  "ipa": "/ˈfaɪnaɪt/",
+  "pos": "adjective",
+  "meaning": "hữu hạn",
+  "definition": "Having an end or limit; (of a quantity) constrained by bounds; (of a set) whose number of elements is a natural number.",
+  "example": "The \"goes\" in \"he goes\" is a finite form of a verb",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/finite-us.mp3"
+ },
+ {
+  "word": "foundation",
+  "ipa": "/faʊnˈdeɪʃən/",
+  "pos": "noun",
+  "meaning": "thành lập,sáng lập; tổ chức",
+  "definition": "The act of founding, fixing, establishing, or beginning to erect.",
+  "example": "The foundation of his institute has been wrought with difficulty.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/foundation-us.mp3"
+ },
+ {
+  "word": "globe",
+  "ipa": "/ɡloːb/",
+  "pos": "noun",
+  "meaning": "trái đất",
+  "definition": "Any spherical (or nearly spherical) object.",
+  "example": "the globe of the eye; the globe of a lamp",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/globe-au.mp3"
+ },
+ {
+  "word": "grade",
+  "ipa": "/ɡɹeɪd/",
+  "pos": "noun",
+  "meaning": "điểm, điếm số; phân loại, xếp loại",
+  "definition": "A rating.",
+  "example": "I gave him a good grade for effort.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/grade-us.mp3"
+ },
+ {
+  "word": "guarantee",
+  "ipa": "/ˌɡæɹənˈtiː/",
+  "pos": "noun",
+  "meaning": "bảo hành, bảo lãnh, người bảo lãnh; cam đoan, bảo đảm",
+  "definition": "Anything that assures a certain outcome.",
+  "example": "Can you give me a guarantee that he will be fit for the match?",
+  "audio": ""
+ },
+ {
+  "word": "hierarchy",
+  "ipa": "/ˈhaɪ.ə.ɹɑː(ɹ).ki/",
+  "pos": "noun",
+  "meaning": "thứ bậc",
+  "definition": "A body of authoritative officials organized in nested ranks.",
+  "example": "A body of authoritative officials organized in nested ranks.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/hierarchy-us.mp3"
+ },
+ {
+  "word": "identical",
+  "ipa": "/aɪˈdɛntɪkl̩/",
+  "pos": "noun",
+  "meaning": "trùng",
+  "definition": "(usually pluralized) Something which has exactly the same properties as something else.",
+  "example": "(usually pluralized) Something which has exactly the same properties as something else.",
+  "audio": ""
+ },
+ {
+  "word": "ideology",
+  "ipa": "/ˌaɪ.diːˈɒl.ə.d͡ʒiː/",
+  "pos": "noun",
+  "meaning": "ý thức hệ",
+  "definition": "Doctrine, philosophy, body of beliefs or principles belonging to an individual or group.",
+  "example": "A dictatorship, in order to secure its reign, bans things that do not conform to its ideology.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ideology-us.mp3"
+ },
+ {
+  "word": "infer",
+  "ipa": "/ɪnˈfɜː/",
+  "pos": "verb",
+  "meaning": "suy ra",
+  "definition": "To introduce (something) as a reasoned conclusion; to conclude by reasoning or deduction, as from premises or evidence.",
+  "example": "To introduce (something) as a reasoned conclusion; to conclude by reasoning or deduction, as from premises or evidence.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/infer-us.mp3"
+ },
+ {
+  "word": "innovate",
+  "ipa": "/ˈɪnəveɪt/",
+  "pos": "verb",
+  "meaning": "đổi mới",
+  "definition": "To alter, to change into something new; to revolutionize.",
+  "example": "to innovate a word or an act",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/innovate-us.mp3"
+ },
+ {
+  "word": "insert",
+  "ipa": "/ɪnˈsɜːt/",
+  "pos": "noun",
+  "meaning": "chèn vào, lồng vào",
+  "definition": "An image inserted into text.",
+  "example": "This software can print compact disc inserts if you have the right size of paper.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/insert-uk.mp3"
+ },
+ {
+  "word": "media",
+  "ipa": "/ˈmiːdɪə/",
+  "pos": "noun",
+  "meaning": "đa phương tiện",
+  "definition": "The middle layer of the wall of a blood vessel or lymph vessel which is composed of connective and muscular tissue.",
+  "example": "The middle layer of the wall of a blood vessel or lymph vessel which is composed of connective and muscular tissue.",
+  "audio": ""
+ },
+ {
+  "word": "mode",
+  "ipa": "/məʊd/",
+  "pos": "noun",
+  "meaning": "chế độ",
+  "definition": "One of several ancient Greek scales.",
+  "example": "What was the mode of entry?",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/mode-us.mp3"
+ },
+ {
+  "word": "paradigm",
+  "ipa": "/ˈpæ.ɹə.daɪm/",
+  "pos": "noun",
+  "meaning": "mẫu hình",
+  "definition": "A pattern, a way of doing something, especially a pattern of thought, a system of beliefs, a conceptual framework.",
+  "example": "Thomas Kuhn's landmark “The Structure of Scientific Revolutions” got people talking about paradigm shifts, to the point the word itself now suggests an incomplete or biased perspective.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/paradigm-us.mp3"
+ },
+ {
+  "word": "priority",
+  "ipa": "/pɹaɪˈɒɹɨti/",
+  "pos": "noun",
+  "meaning": "ưu tiên",
+  "definition": "An item's relative importance.",
+  "example": "He set his e-mail message's priority to high.",
+  "audio": ""
+ },
+ {
+  "word": "prohibit",
+  "ipa": "/pɹəʊˈhɪbɪt/",
+  "pos": "verb",
+  "meaning": "ngăn cản",
+  "definition": "To forbid, disallow, or proscribe officially; to make illegal or illicit.",
+  "example": "The restaurant prohibits smoking on the patio.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/prohibit-us.mp3"
+ },
+ {
+  "word": "publication",
+  "ipa": "/ˌpʌblɪˈkeɪʃən/",
+  "pos": "noun",
+  "meaning": "sự xuất bản",
+  "definition": "The act of publishing printed or other matter.",
+  "example": "The act of publishing printed or other matter.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/publication-us.mp3"
+ },
+ {
+  "word": "quote",
+  "ipa": "/kwəʊt/",
+  "pos": "noun",
+  "meaning": "trích dẫn",
+  "definition": "A quotation; a statement attributed to a person.",
+  "example": "After going over the hefty quotes, the board decided it was cheaper to have the project executed by its own staff.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/quote-us.mp3"
+ },
+ {
+  "word": "release",
+  "ipa": "/ɹɪˈliːs/",
+  "pos": "noun",
+  "meaning": "làm nhẹ, bớt, thả, phóng thích, phát hành;giải thoát",
+  "definition": "The event of setting (someone or something) free (e.g. hostages, slaves, prisoners, caged animals, hooked or stuck mechanisms).",
+  "example": "The video store advertised that it had all the latest releases.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/release-1-us.mp3"
+ },
+ {
+  "word": "reverse",
+  "ipa": "/ɹɪˈvɜːs/",
+  "pos": "noun",
+  "meaning": "đảo, ngược lại; điểu trái ngược, mặt trái",
+  "definition": "The opposite of something.",
+  "example": "We believed the Chinese weren't ready for us. In fact, the reverse was true.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/reverse-us.mp3"
+ },
+ {
+  "word": "simulate",
+  "ipa": "/-jə-/",
+  "pos": "verb",
+  "meaning": "mô phỏng",
+  "definition": "To model, replicate, duplicate the behavior, appearance or properties of.",
+  "example": "We will use a smoke machine to simulate the fog you will actually encounter.",
+  "audio": ""
+ },
+ {
+  "word": "sole",
+  "ipa": "/səʊl/",
+  "pos": "noun",
+  "meaning": "phần của mặt đứt gãy",
+  "definition": "A wooden band or yoke put around the neck of an ox or cow in the stall.",
+  "example": "A wooden band or yoke put around the neck of an ox or cow in the stall.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sole-us.mp3"
+ },
+ {
+  "word": "somewhat",
+  "ipa": "/ˈsʌmwɒt/",
+  "pos": "noun",
+  "meaning": "đến mức độ nào đó",
+  "definition": "More or less; a certain quantity or degree; a part, more or less; something.",
+  "example": "The crowd was somewhat larger than expected, perhaps due to the good weather.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/somewhat-us.mp3"
+ },
+ {
+  "word": "submit",
+  "ipa": "/səbˈmɪt/",
+  "pos": "verb",
+  "meaning": "gửi",
+  "definition": "To yield or give way to another.",
+  "example": "They will not submit to the destruction of their rights.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/submit-us.mp3"
+ },
+ {
+  "word": "successor",
+  "ipa": "/səkˈsɛsə(ɹ)/",
+  "pos": "noun",
+  "meaning": "người thừa kế",
+  "definition": "A person or thing that immediately follows another in holding an office or title.",
+  "example": "George W. Bush was successor to Bill Clinton as President of the US.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/successor-us.mp3"
+ },
+ {
+  "word": "survive",
+  "ipa": "/səˈvʌɪv/",
+  "pos": "verb",
+  "meaning": "sống sót",
+  "definition": "Of a person, to continue to live; to remain alive.",
+  "example": "His children survived him; he was survived by his children.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/survive-us.mp3"
+ },
+ {
+  "word": "thesis",
+  "ipa": "/ˈθisɪs/",
+  "pos": "noun",
+  "meaning": "đồ án",
+  "definition": "Senses relating to logic, rhetoric, etc.",
+  "example": "Senses relating to logic, rhetoric, etc.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/thesis-us.mp3"
+ },
+ {
+  "word": "topic",
+  "ipa": "/ˈtɒpɪk/",
+  "pos": "noun",
+  "meaning": "chủ đề",
+  "definition": "Subject; theme; a category or general area of interest.",
+  "example": "A society where a topic cannot be discussed, does not have free speech.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/topic-us.mp3"
+ },
+ {
+  "word": "transmit",
+  "ipa": "/tɹænsˈmɪt/",
+  "pos": "verb",
+  "meaning": "gửi",
+  "definition": "To send or convey something from one person, place or thing to another.",
+  "example": "To send or convey something from one person, place or thing to another.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/transmit-us.mp3"
+ },
+ {
+  "word": "ultimate",
+  "ipa": "/ˈʌltɪmɪt/",
+  "pos": "noun",
+  "meaning": "cuối cùng, sau cùng",
+  "definition": "The most basic or fundamental of a set of things",
+  "example": "the ultimate disappointment",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ultimate-uk.mp3"
+ },
+ {
+  "word": "visible",
+  "ipa": "/ˈvɪzəb(ə)l/",
+  "pos": "adjective",
+  "meaning": "hữu hình",
+  "definition": "Able to be seen.",
+  "example": "When the sun rises, the world becomes visible.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/visible-us.mp3"
+ },
+ {
+  "word": "voluntary",
+  "ipa": "/ˈvɒ.lən.tɹi/",
+  "pos": "noun",
+  "meaning": "tự nguyện.",
+  "definition": "A short piece of music, often having improvisation, played on a solo instrument.",
+  "example": "If a man accidentally kills another by lopping a tree, it is not voluntary manslaughter.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/voluntary-us.mp3"
+ },
+ {
+  "word": "abandon",
+  "ipa": "/əˈbæn.dən/",
+  "pos": "verb",
+  "meaning": "từ bỏ",
+  "definition": "To give up or relinquish control of, to surrender or to give oneself over, or to yield to one's emotions.",
+  "example": "Many baby girls have been abandoned on the streets of Beijing.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/abandon-us.mp3"
+ },
+ {
+  "word": "accompany",
+  "ipa": "/ə.ˈkʌm.pə.ni/",
+  "pos": "verb",
+  "meaning": "kèm theo",
+  "definition": "To go with or attend as a companion or associate; to keep company with; to go along with.",
+  "example": "Geoffrey accompanied the group on their pilgrimage.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/accompany-us.mp3"
+ },
+ {
+  "word": "accumulate",
+  "ipa": "/əˈkjuːmjʊˌleɪt/",
+  "pos": "verb",
+  "meaning": "tích lũy",
+  "definition": "To heap up in a mass; to pile up; to collect or bring together (either literally or figuratively)",
+  "example": "He wishes to accumulate a sum of money.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/accumulate-us.mp3"
+ },
+ {
+  "word": "append",
+  "ipa": "/əˈpɛnd/",
+  "pos": "noun",
+  "meaning": "nối thêm",
+  "definition": "An instance of writing more data to the end of an existing file.",
+  "example": "An inscription was appended to the column.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/append-us.mp3"
+ },
+ {
+  "word": "appreciate",
+  "ipa": "/əˈpɹiː.si.eɪt/",
+  "pos": "verb",
+  "meaning": "thấy rõ; nhận thức",
+  "definition": "To be grateful or thankful for.",
+  "example": "I appreciate your efforts",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/appreciate-us.mp3"
+ },
+ {
+  "word": "arbitrary",
+  "ipa": "/ˈɑɹ.bɪ.tɹɛ(ə).ɹi/",
+  "pos": "noun",
+  "meaning": "tùy ý",
+  "definition": "Anything arbitrary, such as an arithmetical value or a fee.",
+  "example": "Benjamin Franklin's designation of \"positive\" and \"negative\" to different charges was arbitrary.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/arbitrary-us.mp3"
+ },
+ {
+  "word": "automate",
+  "ipa": "/ˈɔtoʊˌmeɪt/",
+  "pos": "verb",
+  "meaning": "tự động hóa",
+  "definition": "To replace or enhance human labor with machines.",
+  "example": "Many offices still need to automate.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/automate-us.mp3"
+ },
+ {
+  "word": "bias",
+  "ipa": "/ˈbaɪəs/",
+  "pos": "noun",
+  "meaning": "thiên kiến",
+  "definition": "Inclination towards something; predisposition, partiality, prejudice, preference, predilection.",
+  "example": "Our prejudices bias our views.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/bias-us.mp3"
+ },
+ {
+  "word": "chart",
+  "ipa": "/tʃɑːt/",
+  "pos": "noun",
+  "meaning": "đồ thị",
+  "definition": "A map.",
+  "example": "Let's chart how we're going to get from here to there.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/chart-us.mp3"
+ },
+ {
+  "word": "clarify",
+  "ipa": "/ˈklæɹɪfaɪ/",
+  "pos": "verb",
+  "meaning": "làm rõ",
+  "definition": "(of liquids, such as wine or syrup) To make clear or bright by freeing from feculent matter",
+  "example": "Leave the wine for 24 hours and it will clarify.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/clarify-uk.mp3"
+ },
+ {
+  "word": "commodity",
+  "ipa": "/kəˈmɒdəti/",
+  "pos": "noun",
+  "meaning": "thế phẩm",
+  "definition": "Anything movable (a good) that is bought and sold.",
+  "example": "The price of crude oil is determined in continuous trading between professional players in World's many commodities exchanges.",
+  "audio": ""
+ },
+ {
+  "word": "complement",
+  "ipa": "/ˈkɒmpləmənt/",
+  "pos": "noun",
+  "meaning": "số người biên chế quy định (trên tàu)",
+  "definition": "A protective substance that exists in the serum or other bodily fluid and is capable of killing microorganisms; complement.",
+  "example": "The complement of blue is orange.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/complement-uk.mp3"
+ },
+ {
+  "word": "conform",
+  "ipa": "/kənˈfɔːm/",
+  "pos": "verb",
+  "meaning": "tuân thủ",
+  "definition": "(of persons, often followed by to) To act in accordance with expectations; to behave in the manner of others, especially as a result of social pressure.",
+  "example": "(of persons, often followed by to) To act in accordance with expectations; to behave in the manner of others, especially as a result of social pressure.",
+  "audio": ""
+ },
+ {
+  "word": "contemporary",
+  "ipa": "/kənˈtɛm.p(ə).ɹi/",
+  "pos": "noun",
+  "meaning": "đương thời, đương đại",
+  "definition": "Someone or something living at the same time, or of roughly the same age as another.",
+  "example": "Cervantes was a contemporary of Shakespeare.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/contemporary-us.mp3"
+ },
+ {
+  "word": "contradict",
+  "ipa": "/kɒntɹəˈdɪkt/",
+  "pos": "verb",
+  "meaning": "tiếp tục",
+  "definition": "To deny the truth of (a statement or statements).",
+  "example": "His testimony contradicts hers.",
+  "audio": ""
+ },
+ {
+  "word": "crucial",
+  "ipa": "/ˈkɹuː.ʃəl/",
+  "pos": "adjective",
+  "meaning": "quyết định, cốt yếu",
+  "definition": "Essential or decisive for determining the outcome or future of something; extremely important.",
+  "example": "A secure supply of crude oil is crucial for any modern nation, let alone a superpower.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/crucial-au.mp3"
+ },
+ {
+  "word": "currency",
+  "ipa": "/ˈkʌɹ.ən.si/",
+  "pos": "noun",
+  "meaning": "tiền tệ",
+  "definition": "Money or other items used to facilitate transactions.",
+  "example": "Wampum was used as a currency by Amerindians.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/currency-us.mp3"
+ },
+ {
+  "word": "denote",
+  "ipa": "/dɪˈnəʊt/",
+  "pos": "verb",
+  "meaning": "tỏ rõ, biểu thị",
+  "definition": "To indicate; to mark.",
+  "example": "The yellow blazes denote the trail.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/denote-us.mp3"
+ },
+ {
+  "word": "detect",
+  "ipa": "/dɪˈtɛkt/",
+  "pos": "verb",
+  "meaning": "phát hiện",
+  "definition": "To discover or find by careful search, examination, or probing",
+  "example": "To discover or find by careful search, examination, or probing",
+  "audio": ""
+ },
+ {
+  "word": "deviate",
+  "ipa": "/ˈdiːvi.ət/",
+  "pos": "noun",
+  "meaning": "lệch hướng",
+  "definition": "A person with deviant behaviour; a deviant, degenerate or pervert.",
+  "example": "His exhibition of nude paintings deviated from the norm.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/deviate-uk.mp3"
+ },
+ {
+  "word": "displace",
+  "ipa": "/dɪsˈpleɪs/",
+  "pos": "verb",
+  "meaning": "dịch hình",
+  "definition": "To put out of place; to disarrange.",
+  "example": "Electronic calculators soon displaced the older mechanical kind.",
+  "audio": ""
+ },
+ {
+  "word": "drama",
+  "ipa": "/ˈdɹæmə/",
+  "pos": "noun",
+  "meaning": "kịch, tuồng",
+  "definition": "A composition, normally in prose, telling a story and intended to be represented by actors impersonating the characters and speaking the dialogue",
+  "example": "A composition, normally in prose, telling a story and intended to be represented by actors impersonating the characters and speaking the dialogue",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/drama-us.mp3"
+ },
+ {
+  "word": "eventual",
+  "ipa": "/ə-/",
+  "pos": "adjective",
+  "meaning": "cuối cùng",
+  "definition": "Finally resulting or occuring (after a period of time).",
+  "example": "They both opposed an eventual imposition of anti-dumping measures as they considered that it could lead to a cessation of imports of the product concerned from the PRC79.",
+  "audio": ""
+ },
+ {
+  "word": "exhibit",
+  "ipa": "/ɛɡ-/",
+  "pos": "noun",
+  "meaning": "trưng bày, triển lãm; vật trưng bày",
+  "definition": "An instance of exhibiting.",
+  "example": "The museum's new exhibit is drawing quite a crowd.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/exhibit-us.mp3"
+ },
+ {
+  "word": "highlight",
+  "ipa": "/ˈhaɪ.ˌlaɪt/",
+  "pos": "noun",
+  "meaning": "nổi bật",
+  "definition": "An area or a spot in a drawing, painting, or photograph that is strongly illuminated.",
+  "example": "Meeting my future wife was the highlight of my trip to Spain.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/highlight-us.mp3"
+ },
+ {
+  "word": "implicit",
+  "ipa": "/ɪmˈplɪsɪt/",
+  "pos": "adjective",
+  "meaning": "ngầm chứa",
+  "definition": "Implied indirectly, without being directly expressed",
+  "example": "Implied indirectly, without being directly expressed",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/implicit-us.mp3"
+ },
+ {
+  "word": "induce",
+  "ipa": "/ɪnˈdjuːs/",
+  "pos": "verb",
+  "meaning": "thúc sinh",
+  "definition": "To lead by persuasion or influence; incite or prevail upon.",
+  "example": "His meditation induced a compromise.   Opium induces sleep.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/induce-us.mp3"
+ },
+ {
+  "word": "infrastructure",
+  "ipa": "/ˈɪnfɹəˌstɹʌk(t)ʃɚ/",
+  "pos": "noun",
+  "meaning": "cơ sở hạ tầng",
+  "definition": "(systems theory) An underlying base or foundation especially for an organization or system.",
+  "example": "The parasitic tyranny's infrastructure depends on secrecy in order to be effective.",
+  "audio": ""
+ },
+ {
+  "word": "inspect",
+  "ipa": "/ɪnˈspɛkt/",
+  "pos": "verb",
+  "meaning": "theo dõi",
+  "definition": "To examine critically or carefully; especially, to search out problems or determine condition; to scrutinize.",
+  "example": "Inspect the system for leaks.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/inspect-us.mp3"
+ },
+ {
+  "word": "intense",
+  "ipa": "/ɪnˈtɛns/",
+  "pos": "adjective",
+  "meaning": "mãnh liệt",
+  "definition": "Strained; tightly drawn.",
+  "example": "intense study;  intense thought",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/intense-us.mp3"
+ },
+ {
+  "word": "manipulate",
+  "ipa": "/məˈnɪpjʊleɪt/",
+  "pos": "verb",
+  "meaning": "thao túng",
+  "definition": "To move, arrange or operate something using the hands",
+  "example": "To move, arrange or operate something using the hands",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/manipulate-us.mp3"
+ },
+ {
+  "word": "nuclear",
+  "ipa": "/ˈn(j)ukliɚ/",
+  "pos": "noun",
+  "meaning": "hạt nhân, nguyên tử&#10;",
+  "definition": "Nuclear power",
+  "example": "a nuclear reactor",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/nuclear-us.mp3"
+ },
+ {
+  "word": "offset",
+  "ipa": "/ɒfˈsɛt/",
+  "pos": "noun",
+  "meaning": "sự cân đối",
+  "definition": "Anything that acts as counterbalance; a compensating equivalent.",
+  "example": "Today's victory was an offset to yesterday's defeat.",
+  "audio": ""
+ },
+ {
+  "word": "paragraph",
+  "ipa": "/ˈpæɹəɡɹɑːf/",
+  "pos": "noun",
+  "meaning": "đoạn",
+  "definition": "A passage in text that is about a different subject from the preceding text, marked by commencing on a new line, the first line sometimes being indented.",
+  "example": "A passage in text that is about a different subject from the preceding text, marked by commencing on a new line, the first line sometimes being indented.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/paragraph-us.mp3"
+ },
+ {
+  "word": "plus",
+  "ipa": "/plʌs/",
+  "pos": "noun",
+  "meaning": "cộng",
+  "definition": "A positive quantity.",
+  "example": "He is a real plus to the team.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/plus-us.mp3"
+ },
+ {
+  "word": "practitioner",
+  "ipa": "/pɹækˈtɪʃənə/",
+  "pos": "noun",
+  "meaning": "học viên",
+  "definition": "A person who practices a profession or art, especially law or medicine.",
+  "example": "A person who practices a profession or art, especially law or medicine.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/practitioner-uk.mp3"
+ },
+ {
+  "word": "prospect",
+  "ipa": "/ˈpɹɒspɛkt/",
+  "pos": "noun",
+  "meaning": "viễn cảnh; triển vọng, mong chờ",
+  "definition": "The region which the eye overlooks at one time; view; scene; outlook.",
+  "example": "The region which the eye overlooks at one time; view; scene; outlook.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/prospect-us-noun.mp3"
+ },
+ {
+  "word": "radical",
+  "ipa": "/ˈɹædɪkəl/",
+  "pos": "noun",
+  "meaning": "căn bản",
+  "definition": "(historical: 19th-century Britain) A member of the most progressive wing of the Liberal Party; someone favouring social reform (but generally stopping short of socialism).",
+  "example": "His beliefs are radical.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/radical-au.mp3"
+ },
+ {
+  "word": "random",
+  "ipa": "/ˈɹændəm/",
+  "pos": "noun",
+  "meaning": "ngẫu nhiên",
+  "definition": "A roving motion; course without definite direction; lack of rule or method; chance.",
+  "example": "The party was boring. It was full of randoms.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/random-us.mp3"
+ },
+ {
+  "word": "reinforce",
+  "ipa": "/ˌɹiːɪnˈfɔː(ɹ)s/",
+  "pos": "verb",
+  "meaning": "củng cố",
+  "definition": "To strengthen, especially by addition or augmentation.",
+  "example": "He reinforced the handle with a metal rod and a bit of tape.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/reinforce-us.mp3"
+ },
+ {
+  "word": "restore",
+  "ipa": "/ɹɪˈstɔː/",
+  "pos": "noun",
+  "meaning": "hoàn lại, trả lại; sửa chữa lại, phục hồi lại",
+  "definition": "The act of recovering data or a system from a backup.",
+  "example": "We backed up the data successfully, but the restore failed.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/restore-us.mp3"
+ },
+ {
+  "word": "revise",
+  "ipa": "/ɹɪˈvaɪ̯z/",
+  "pos": "noun",
+  "meaning": "đọc lại, xem lại, sửa lại, ôn lại",
+  "definition": "A review or a revision.",
+  "example": "This statute should be revised.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/revise-us.mp3"
+ },
+ {
+  "word": "tense",
+  "ipa": "/tɛns/",
+  "pos": "noun",
+  "meaning": "căng thẳng",
+  "definition": "(grammar) Any of the forms of a verb which distinguish when an action or state of being occurs or exists.",
+  "example": "English only has a present tense and a past tense; it has no future tense.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/tense-us.mp3"
+ },
+ {
+  "word": "terminate",
+  "ipa": "/ˈtɜːmɪneɪt/",
+  "pos": "verb",
+  "meaning": "kết thúc",
+  "definition": "To end, especially in an incomplete state.",
+  "example": "to terminate a surface by a line",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/terminate-uk.mp3"
+ },
+ {
+  "word": "theme",
+  "ipa": "/θiːm/",
+  "pos": "noun",
+  "meaning": "chủ đề",
+  "definition": "A subject of a talk or an artistic piece; a topic.",
+  "example": "We themed the birthday party around superheroes.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/theme-us.mp3"
+ },
+ {
+  "word": "uniform",
+  "ipa": "/ˈjuːnɪfɔːm/",
+  "pos": "noun",
+  "meaning": "đồng phục",
+  "definition": "A distinctive outfit that serves to identify members of a group.",
+  "example": "A distinctive outfit that serves to identify members of a group.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/uniform-us.mp3"
+ },
+ {
+  "word": "vehicle",
+  "ipa": "/ˈvɪː(ə).kəl/",
+  "pos": "noun",
+  "meaning": "phương tiện&#09;giao thông",
+  "definition": "A conveyance; a device for carrying or transporting substances, objects or individuals.",
+  "example": "A conveyance; a device for carrying or transporting substances, objects or individuals.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/vehicle-us.mp3"
+ },
+ {
+  "word": "via",
+  "ipa": "/ˈvaɪə/",
+  "pos": "noun",
+  "meaning": "qua",
+  "definition": "A main road or highway, especially in ancient Rome. (Mainly used in set phrases, below.)",
+  "example": "A main road or highway, especially in ancient Rome. (Mainly used in set phrases, below.)",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/via-uk.mp3"
+ },
+ {
+  "word": "visual",
+  "ipa": "/ˈvɪʒuəl/",
+  "pos": "noun",
+  "meaning": "thị giác",
+  "definition": "Any element of something that depends on sight.",
+  "example": "Any element of something that depends on sight.",
+  "audio": ""
+ },
+ {
+  "word": "accommodate",
+  "ipa": "/əˈkɒməˌdeɪt/",
+  "pos": "verb",
+  "meaning": "đáp ứng",
+  "definition": "To render fit, suitable, or correspondent; to adapt.",
+  "example": "to accommodate ourselves to circumstances",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/accommodate-us.mp3"
+ },
+ {
+  "word": "analogy",
+  "ipa": "/əˈnæləd͡ʒi/",
+  "pos": "noun",
+  "meaning": "sự tương tự",
+  "definition": "A relationship of resemblance or equivalence between two situations, people, or objects, especially when used as a basis for explanation or extrapolation.",
+  "example": "A relationship of resemblance or equivalence between two situations, people, or objects, especially when used as a basis for explanation or extrapolation.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/analogy-us.mp3"
+ },
+ {
+  "word": "anticipate",
+  "ipa": "/ænˈtɪs.ɪ.peɪt/",
+  "pos": "verb",
+  "meaning": "thấy trước, chặn trước, lường trước",
+  "definition": "To act before (someone), especially to prevent an action.",
+  "example": "The advocate plans to anticipate a part of her argument.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/anticipate-us.mp3"
+ },
+ {
+  "word": "assure",
+  "ipa": "/əˈʃɔː/",
+  "pos": "verb",
+  "meaning": "đảm bảo, cam đoan",
+  "definition": "To make sure and secure.",
+  "example": "He assured of his commitment to her happiness.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/assure-us.mp3"
+ },
+ {
+  "word": "attain",
+  "ipa": "/əˈteɪn/",
+  "pos": "verb",
+  "meaning": "đạt được, hoàn thành",
+  "definition": "To gain (an object or desired result).",
+  "example": "To attain such a high level of proficiency requires hours of practice each day.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/attain-us.mp3"
+ },
+ {
+  "word": "bulk",
+  "ipa": "/bʌlk/",
+  "pos": "noun",
+  "meaning": "xếp thành đống",
+  "definition": "Size, specifically, volume.",
+  "example": "I understood the bulk of what you were saying, just one of two points I need to hear again.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/bulk-us.mp3"
+ },
+ {
+  "word": "cease",
+  "ipa": "/siːs/",
+  "pos": "noun",
+  "meaning": "dừng, ngớt",
+  "definition": "Cessation; extinction (see without cease).",
+  "example": "And with that, his twitching ceased.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/cease-us.mp3"
+ },
+ {
+  "word": "coincide",
+  "ipa": "/ˌkoʊɪnˈsaɪd/",
+  "pos": "verb",
+  "meaning": "trùng nhau",
+  "definition": "To occupy exactly the same space.",
+  "example": "The two squares coincide nicely.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/coincide-us.mp3"
+ },
+ {
+  "word": "commence",
+  "ipa": "/kəˈmɛns/",
+  "pos": "verb",
+  "meaning": "bắt đầu",
+  "definition": "To begin, start.",
+  "example": "To begin, start.",
+  "audio": ""
+ },
+ {
+  "word": "compatible",
+  "ipa": "/kəmˈpætəbəl/",
+  "pos": "noun",
+  "meaning": "hỗ trợ",
+  "definition": "Something that is compatible with something else.",
+  "example": "a computer company that sells IBM compatibles",
+  "audio": ""
+ },
+ {
+  "word": "concurrent",
+  "ipa": "/kɒŋˈkʌɹənt/",
+  "pos": "noun",
+  "meaning": "đồng thời",
+  "definition": "One who, or that which, concurs; a joint or contributory cause.",
+  "example": "the concurrent jurisdiction of courts",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/concurrent-uk.mp3"
+ },
+ {
+  "word": "confine",
+  "ipa": "/ˈkɒnfaɪn/",
+  "pos": "noun",
+  "meaning": "giam giữ, hạn chế",
+  "definition": "(chiefly in the plural) A boundary or limit.",
+  "example": "(chiefly in the plural) A boundary or limit.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/confine-uk.mp3"
+ },
+ {
+  "word": "controversy",
+  "ipa": "/ˈkɑntɹəˌvɝsi/",
+  "pos": "noun",
+  "meaning": "tranh cãi",
+  "definition": "A debate or discussion of opposing opinions; (generally) strife.",
+  "example": "A debate or discussion of opposing opinions; (generally) strife.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/controversy-us.mp3"
+ },
+ {
+  "word": "device",
+  "ipa": "/dəˈvaɪs/",
+  "pos": "noun",
+  "meaning": "thiết bị, dụng cụ",
+  "definition": "Any piece of equipment made for a particular purpose, especially a mechanical or electrical one.",
+  "example": "There are a number of household devices in a kitchen such as a dishwasher, a garbage disposal, or an electric can opener.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/device-us.mp3"
+ },
+ {
+  "word": "devote",
+  "ipa": "/dɪˈvəʊt/",
+  "pos": "verb",
+  "meaning": "hiến dâng",
+  "definition": "To give one's time, focus one's efforts, commit oneself, etc. entirely for, on, or to a certain matter",
+  "example": "I devoted this afternoon to repainting my study, and nothing will get in my way.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/devote-us.mp3"
+ },
+ {
+  "word": "diminish",
+  "ipa": "/dɪˈmɪnɪʃ/",
+  "pos": "verb",
+  "meaning": "giảm bớt",
+  "definition": "To make smaller.",
+  "example": "To make smaller.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/diminish-us.mp3"
+ },
+ {
+  "word": "distort",
+  "ipa": "/dɪsˈtɔːt/",
+  "pos": "verb",
+  "meaning": "vặn vẹo;bóp méo;làm méo mó",
+  "definition": "To bring something out of shape, to misshape.",
+  "example": "In their articles, journalists sometimes distort the truth.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/distort-uk.mp3"
+ },
+ {
+  "word": "erode",
+  "ipa": "/ɪˈɹoʊd/",
+  "pos": "verb",
+  "meaning": "làm xói mòn",
+  "definition": "To wear away by abrasion, corrosion or chemical reaction.",
+  "example": "to erode a person's trust",
+  "audio": ""
+ },
+ {
+  "word": "ethic",
+  "ipa": "/ˈɛθɪk/",
+  "pos": "noun",
+  "meaning": "luân lý học",
+  "definition": "A set of principles of right and wrong behaviour guiding, or representative of, a specific culture, society, group, or individual.",
+  "example": "I think the golden rule is a great ethic.",
+  "audio": ""
+ },
+ {
+  "word": "format",
+  "ipa": "/ˈfɔː(ɹ).mæt/",
+  "pos": "noun",
+  "meaning": "tạo khuân",
+  "definition": "The layout of a publication or document.",
+  "example": "The radio station changed the format of its evening program.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/format-us.mp3"
+ },
+ {
+  "word": "found",
+  "ipa": "/faʊnd/",
+  "pos": "verb",
+  "meaning": "tìm thấy",
+  "definition": "To encounter or discover by accident; to happen upon.",
+  "example": "I found my car keys. They were under the couch.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/found-us.mp3"
+ },
+ {
+  "word": "inherent",
+  "ipa": "/ɪnˈhɛɹənt/",
+  "pos": "adjective",
+  "meaning": "vốn có/nội tại",
+  "definition": "Naturally as part or consequence of something.",
+  "example": "Naturally as part or consequence of something.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/inherent-uk.mp3"
+ },
+ {
+  "word": "insight",
+  "ipa": "/ˈɪnsaɪt/",
+  "pos": "noun",
+  "meaning": "tầm nhìn",
+  "definition": "A sight or view of the interior of anything; a deep inspection or view; introspection; frequently used with into.",
+  "example": "A sight or view of the interior of anything; a deep inspection or view; introspection; frequently used with into.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/insight-us.mp3"
+ },
+ {
+  "word": "integral",
+  "ipa": "/ˈɪntɪɡɹəl/",
+  "pos": "noun",
+  "meaning": "tích phân",
+  "definition": "A number, the limit of the sums computed in a process in which the domain of a function is divided into small subsets and a possibly nominal value of the function on each subset is multiplied by the measure of that subset, all these products then being summed.",
+  "example": "The integral of x\\mapsto x^2 on [0,1] is \\frac{1}{3}.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/integral-uk.mp3"
+ },
+ {
+  "word": "intermediate",
+  "ipa": "/ɪntə(ɹ)ˈmidi.ət/",
+  "pos": "noun",
+  "meaning": "trung cấp",
+  "definition": "Anything in an intermediate position.",
+  "example": "Central banks need to regulate the entities that intermediate monetary transactions.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/intermediate-uk.mp3"
+ },
+ {
+  "word": "mediate",
+  "ipa": "/ˈmidi.ət/",
+  "pos": "verb",
+  "meaning": "hòa giải",
+  "definition": "To resolve differences, or to bring about a settlement, between conflicting parties.",
+  "example": "To resolve differences, or to bring about a settlement, between conflicting parties.",
+  "audio": ""
+ },
+ {
+  "word": "medium",
+  "ipa": "/ˈmiːdɪəm/",
+  "pos": "noun",
+  "meaning": "trung bình",
+  "definition": "(plural media or mediums) The chemistry of the surrounding environment, e.g. solid, liquid, gas, vacuum, or a specific substance such as a solvent.",
+  "example": "Acrylics, oils, charcoal, and gouache are all mediums I used in my painting.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/medium-us.mp3"
+ },
+ {
+  "word": "military",
+  "ipa": "/ˈmɪl.ɪ.tɹi/",
+  "pos": "noun",
+  "meaning": "quân đội, quân sự",
+  "definition": "Armed forces.",
+  "example": "He spent six years in the military.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/military-us.mp3"
+ },
+ {
+  "word": "minimal",
+  "ipa": "/mɪnəməl/",
+  "pos": "adjective",
+  "meaning": "tối thiểu.",
+  "definition": "The smallest possible amount, quantity, or degree.",
+  "example": "The smallest possible amount, quantity, or degree.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/minimal-us.mp3"
+ },
+ {
+  "word": "mutual",
+  "ipa": "/ˈmjuːt͡ʃuəl/",
+  "pos": "noun",
+  "meaning": "lẫn nhau, tương hỗ&#10;",
+  "definition": "A mutual fund.",
+  "example": "They were mutual enemies.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/mutual-us.mp3"
+ },
+ {
+  "word": "norm",
+  "ipa": "/nɔːm/",
+  "pos": "noun",
+  "meaning": "định mức",
+  "definition": "That which is normal or typical.",
+  "example": "Unemployment is the norm in this part of the country.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/norm-us.mp3"
+ },
+ {
+  "word": "overlap",
+  "ipa": "/ˈəʊvəˌlæp/",
+  "pos": "noun",
+  "meaning": "sự phủ chồng",
+  "definition": "Something that overlaps or is overlapped",
+  "example": "The mouse-mat overlapped the edge of the desk.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/overlap-uk.mp3"
+ },
+ {
+  "word": "passive",
+  "ipa": "/ˈpæs.ɪv/",
+  "pos": "noun",
+  "meaning": "bị động",
+  "definition": "(grammar) The passive voice of verbs.",
+  "example": "He remained passive during the protest.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/passive-us.mp3"
+ },
+ {
+  "word": "portion",
+  "ipa": "/ˈpoəɹʃən/",
+  "pos": "noun",
+  "meaning": "quấn thứ hai.",
+  "definition": "An allocated amount.",
+  "example": "An allocated amount.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/portion-us.mp3"
+ },
+ {
+  "word": "preliminary",
+  "ipa": "/pɹɪˈlɪmɪnəɹi/",
+  "pos": "noun",
+  "meaning": "sơ bộ",
+  "definition": "A preparation for a main matter; an introduction.",
+  "example": "These are just the preliminary results.",
+  "audio": ""
+ },
+ {
+  "word": "protocol",
+  "ipa": "/ˈpɹəʊtəˌkɒl/",
+  "pos": "noun",
+  "meaning": "giao thức",
+  "definition": "The minutes, or official record, of a negotiation or transaction; especially a document drawn up officially which forms the legal basis for subsequent agreements based on it.",
+  "example": "The minutes, or official record, of a negotiation or transaction; especially a document drawn up officially which forms the legal basis for subsequent agreements based on it.",
+  "audio": ""
+ },
+ {
+  "word": "qualitative",
+  "ipa": "/ˈkwɒl.ɪ.tə.tɪv/",
+  "pos": "noun",
+  "meaning": "dinh tinh",
+  "definition": "Something qualitative.",
+  "example": "Something qualitative.",
+  "audio": ""
+ },
+ {
+  "word": "refine",
+  "ipa": "/ɹɪˈfaɪn/",
+  "pos": "verb",
+  "meaning": "nâng cao chất lượng nguồn nhân lực",
+  "definition": "To purify; reduce to a fine, unmixed, or pure state; to free from impurities.",
+  "example": "to refine gold",
+  "audio": ""
+ },
+ {
+  "word": "relax",
+  "ipa": "/ɹɪˈlæks/",
+  "pos": "verb",
+  "meaning": "giải trí, nghỉ ngơi",
+  "definition": "To calm down.",
+  "example": "to relax a rope or cord",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/relax-us.mp3"
+ },
+ {
+  "word": "restrain",
+  "ipa": "/ɹɪˈstɹeɪn/",
+  "pos": "verb",
+  "meaning": "kiềm chế",
+  "definition": "To control or keep in check.",
+  "example": "He was restrained by the straight jacket.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/restrain-us.mp3"
+ },
+ {
+  "word": "revolution",
+  "ipa": "/ˌɹɛvəˈl(j)uːʃən/",
+  "pos": "noun",
+  "meaning": "cuộc cách mạng",
+  "definition": "A political upheaval in a government or nation state characterized by great change.",
+  "example": "A political upheaval in a government or nation state characterized by great change.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/revolution-us.mp3"
+ },
+ {
+  "word": "rigid",
+  "ipa": "/ˈɹɪdʒɪd/",
+  "pos": "noun",
+  "meaning": "cứng rắn",
+  "definition": "A bicycle with no suspension system.",
+  "example": "A bicycle with no suspension system.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/rigid-us.mp3"
+ },
+ {
+  "word": "route",
+  "ipa": "/ɹʉːt/",
+  "pos": "noun",
+  "meaning": "định tuyến",
+  "definition": "A course or way which is traveled or passed.",
+  "example": "The route was used so much that it formed a rut.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/route-us.mp3"
+ },
+ {
+  "word": "scenario",
+  "ipa": "/səˈneːɹi.əʉ/",
+  "pos": "noun",
+  "meaning": "kịch bản",
+  "definition": "An outline of the plot of a dramatic or literary work.",
+  "example": "An outline of the plot of a dramatic or literary work.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/scenario-us.mp3"
+ },
+ {
+  "word": "sphere",
+  "ipa": "/sfɪə/",
+  "pos": "noun",
+  "meaning": "hình cầu",
+  "definition": "A regular three-dimensional object in which every cross-section is a circle; the figure described by the revolution of a circle about its diameter .",
+  "example": "A regular three-dimensional object in which every cross-section is a circle; the figure described by the revolution of a circle about its diameter .",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sphere-us.mp3"
+ },
+ {
+  "word": "supplement",
+  "ipa": "/ˈsʌpləmənt/",
+  "pos": "noun",
+  "meaning": "việc cung cấp",
+  "definition": "Something added, especially to make up for a deficiency.",
+  "example": "There is a £2 supplement if you choose the steak.",
+  "audio": ""
+ },
+ {
+  "word": "suspend",
+  "ipa": "/səˈspɛnd/",
+  "pos": "verb",
+  "meaning": "treo chức",
+  "definition": "To halt something temporarily.",
+  "example": "The meeting was suspended for lunch.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/suspend-uk.mp3"
+ },
+ {
+  "word": "team",
+  "ipa": "/tiːm/",
+  "pos": "noun",
+  "meaning": "đội",
+  "definition": "A set of draught animals, such as two horses in front of a carriage.",
+  "example": "The IT manager leads a team of three software developers.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/team-us.mp3"
+ },
+ {
+  "word": "temporary",
+  "ipa": "/ˈtɛmpəɹi/",
+  "pos": "noun",
+  "meaning": "tạm thời",
+  "definition": "One serving for a limited time; short-term employee.",
+  "example": "One serving for a limited time; short-term employee.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/temporary-us.mp3"
+ },
+ {
+  "word": "trigger",
+  "ipa": "/ˈtɹɪɡə/",
+  "pos": "noun",
+  "meaning": "kích hoạt",
+  "definition": "A finger-operated lever used to fire a gun.",
+  "example": "Just pull the trigger.",
+  "audio": ""
+ },
+ {
+  "word": "unify",
+  "ipa": "/ˈjuːnɪfaɪ/",
+  "pos": "verb",
+  "meaning": "thống nhất",
+  "definition": "Cause to become one; make into a unit; consolidate; merge; combine.",
+  "example": "Cause to become one; make into a unit; consolidate; merge; combine.",
+  "audio": ""
+ },
+ {
+  "word": "violate",
+  "ipa": "/ˈvaɪəˌleɪt/",
+  "pos": "verb",
+  "meaning": "xâm phạm",
+  "definition": "To break or disregard (a rule or convention).",
+  "example": "Accessing unauthorized files violates security protocol.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/violate-us.mp3"
+ },
+ {
+  "word": "vision",
+  "ipa": "/ˈvɪ.ʒ(ə)n/",
+  "pos": "noun",
+  "meaning": "thị lực",
+  "definition": "The sense or ability of sight.",
+  "example": "He tried drinking from the pool of water, but realized it was only a vision.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/vision-us.mp3"
+ },
+ {
+  "word": "adjacent",
+  "ipa": "/əˈdʒeɪ.sənt/",
+  "pos": "noun",
+  "meaning": "kề",
+  "definition": "Something that lies next to something else, especially the side of a right triangle that is neither the hypotenuse nor the opposite.",
+  "example": "Because the conference room is filled, we will have our meeting in the adjacent room.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/adjacent-us.mp3"
+ },
+ {
+  "word": "albeit",
+  "ipa": "/ɔːlˈbiː.ɪt/",
+  "pos": "conjunction",
+  "meaning": "mặc dù,",
+  "definition": "Although, despite (it) being.",
+  "example": "Although, despite (it) being.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/albeit-us.mp3"
+ },
+ {
+  "word": "assemble",
+  "ipa": "/əˈsɛmbl̩/",
+  "pos": "verb",
+  "meaning": "tập hợp",
+  "definition": "To put together.",
+  "example": "He assembled the model ship.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/assemble-us.mp3"
+ },
+ {
+  "word": "collapse",
+  "ipa": "/kəˈlæps/",
+  "pos": "noun",
+  "meaning": "sụt lở",
+  "definition": "The act of collapsing.",
+  "example": "She suffered a terrible collapse after slipping on the wet floor.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/collapse-us.mp3"
+ },
+ {
+  "word": "colleague",
+  "ipa": "/ˈkɒliːɡ/",
+  "pos": "noun",
+  "meaning": "bạn đồng nghiệp",
+  "definition": "A fellow member of a profession, staff, academic faculty or other organization; an associate.",
+  "example": "Young Fortinbras,/ Holding a weak supposal of our worth/...Colleagued with the dream of his advantage,/...hath not failed to pester us with message/ Importing the surrender of those lands/Lost by his father. - Hamlet (Act I, Scene 2)",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/colleague-us.mp3"
+ },
+ {
+  "word": "compile",
+  "ipa": "/kəmpʌɪl/",
+  "pos": "noun",
+  "meaning": "sưu tầm tài liệu",
+  "definition": "An act of compiling code.",
+  "example": "Samuel Johnson compiled one of the most influential dictionaries of the English language.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/compile-uk.mp3"
+ },
+ {
+  "word": "conceive",
+  "ipa": "/kənˈsiːv/",
+  "pos": "verb",
+  "meaning": "thụ tinh",
+  "definition": "To develop an idea; to form in the mind; to plan; to devise; to originate.",
+  "example": "Assisted procreation can help those trying to conceive.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/conceive-us.mp3"
+ },
+ {
+  "word": "convince",
+  "ipa": "/kənˈvɪns/",
+  "pos": "verb",
+  "meaning": "thuyết phục",
+  "definition": "To make someone believe, or feel sure about something, especially by using logic, argument or evidence.",
+  "example": "I wouldn't have or do something, unless I'm convinced that it's good.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/convince-us.mp3"
+ },
+ {
+  "word": "depress",
+  "ipa": "/dɪˈpɹɛs/",
+  "pos": "verb",
+  "meaning": "chán nản, phiền muộn",
+  "definition": "To press down.",
+  "example": "Depress the upper lever to start the machine.",
+  "audio": ""
+ },
+ {
+  "word": "encounter",
+  "ipa": "/ɪnˈkaʊntə/",
+  "pos": "noun",
+  "meaning": "chạm trán, bắt gặp",
+  "definition": "A meeting, especially one that is unplanned or unexpected.",
+  "example": "Their encounter was a matter of chance.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/encounter-us.mp3"
+ },
+ {
+  "word": "enormous",
+  "ipa": "/ɪˈnɔː(ɹ)məs/",
+  "pos": "adjective",
+  "meaning": "to lớn, khổng lồ",
+  "definition": "Deviating from the norm; unusual, extraordinary.",
+  "example": "Deviating from the norm; unusual, extraordinary.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/enormous-us.mp3"
+ },
+ {
+  "word": "forthcoming",
+  "ipa": "/fɔːθˈkʌmɪŋ/",
+  "pos": "noun",
+  "meaning": "sap toi",
+  "definition": "An act of coming forth.",
+  "example": "I shall vote in the forthcoming election.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/forthcoming-us.mp3"
+ },
+ {
+  "word": "integrity",
+  "ipa": "/ɪnˈtɛɡɹəti/",
+  "pos": "noun",
+  "meaning": "tính chính trực",
+  "definition": "Steadfast adherence to a strict moral or ethical code.",
+  "example": "Steadfast adherence to a strict moral or ethical code.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/integrity-us.mp3"
+ },
+ {
+  "word": "intrinsic",
+  "ipa": "/ɪn.ˈtɹɪn.zɪk/",
+  "pos": "noun",
+  "meaning": "tu nhien",
+  "definition": "A built-in function that is implemented directly by the compiler, without any intermediate call to a library.",
+  "example": "You can acquire the fire-resistance intrinsic by eating dragon meat.",
+  "audio": ""
+ },
+ {
+  "word": "invoke",
+  "ipa": "/ɪnˈvoʊk/",
+  "pos": "verb",
+  "meaning": "khởi chạy",
+  "definition": "To call upon (a person, a god) for help, assistance or guidance.",
+  "example": "The envoy invoked the King of Kings's magnanimity to reduce his province's tribute after another drought.",
+  "audio": ""
+ },
+ {
+  "word": "levy",
+  "ipa": "/ˈlɛ.vi/",
+  "pos": "noun",
+  "meaning": "việc thu thuế",
+  "definition": "The act of levying.",
+  "example": "to levy a tax",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/levy-uk.mp3"
+ },
+ {
+  "word": "likewise",
+  "ipa": "/ˈlaɪkˌwaɪz/",
+  "pos": "adverb",
+  "meaning": "và tôi muốn nói...một cách sáng suốt",
+  "definition": "(manner) In a similar manner.",
+  "example": "Public transportation is virtually inaccessible in this country; likewise, its hospitals are also not very user-friendly.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/likewise-us.mp3"
+ },
+ {
+  "word": "nonetheless",
+  "ipa": "/ˌnʌnðəˈlɛs/",
+  "pos": "adverb",
+  "meaning": "dù sao đi nữa",
+  "definition": "Nevertheless.",
+  "example": "Nevertheless.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/nonetheless-us.mp3"
+ },
+ {
+  "word": "notwithstanding",
+  "ipa": "/ˌnɒtwɪðˈstændɪŋ/",
+  "pos": "noun",
+  "meaning": "thông báo",
+  "definition": "An instance of the word \"notwithstanding\", often characteristic of legalese.",
+  "example": "He, notwithstanding, persisted in his inquiries.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/notwithstanding-us.mp3"
+ },
+ {
+  "word": "odd",
+  "ipa": "/ɒd/",
+  "pos": "noun",
+  "meaning": "kỳ lạ",
+  "definition": "(diminutive) An odd number.",
+  "example": "So let's see. There are two evens here and three odds.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/odd-us.mp3"
+ },
+ {
+  "word": "panel",
+  "ipa": "/ˈpænəl/",
+  "pos": "noun",
+  "meaning": "pano",
+  "definition": "A (usually) rectangular section of a surface, or of a covering or of a wall, fence etc.",
+  "example": "Behind the picture was a panel on the wall.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/panel-us.mp3"
+ },
+ {
+  "word": "persist",
+  "ipa": "/pəˈsɪst/",
+  "pos": "verb",
+  "meaning": "kiên trì",
+  "definition": "To go on stubbornly or resolutely.",
+  "example": "To go on stubbornly or resolutely.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/persist-us.mp3"
+ },
+ {
+  "word": "pose",
+  "ipa": "/pəʊz/",
+  "pos": "noun",
+  "meaning": "đưa ra, để ra, đặt",
+  "definition": "Common cold, head cold; catarrh.",
+  "example": "Common cold, head cold; catarrh.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/pose-us.mp3"
+ },
+ {
+  "word": "reluctance",
+  "ipa": "/ɹɪˈlʌktəns/",
+  "pos": "noun",
+  "meaning": "tỉ số của lực trở động",
+  "definition": "Unwillingness to do something.",
+  "example": "Unwillingness to do something.",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/reluctance-us.mp3"
+ },
+ {
+  "word": "undergo",
+  "ipa": "/ˌʌndəˈɡəʊ/",
+  "pos": "verb",
+  "meaning": "thực hiện",
+  "definition": "To go or move under or beneath.",
+  "example": "The project is undergoing great changes.",
+  "audio": ""
+ },
+ {
+  "word": "whereby",
+  "ipa": "/wɛə(ɹ)ˈbaɪ/",
+  "pos": "adverb",
+  "meaning": "tức",
+  "definition": "(interrogative) By what, in which direction; how.",
+  "example": "Whereby goest thou?",
+  "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/whereby-us.mp3"
+ }
 ]

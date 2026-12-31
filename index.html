@@ -9,7 +9,7 @@ h2{margin:0}.i{color:#666}button{font-size:1rem;margin-left:.5rem}</style></head
 <script>
 function say(t){const u=new SpeechSynthesisUtterance(t);u.lang="en-US";speechSynthesis.cancel();speechSynthesis.speak(u)}
 fetch("words.json").then(r=>r.json()).then(d=>{
- list.innerHTML=d.map(w=>`<div class="c"><h2>${w.word} <button onclick="say('${w.word}')">🔊</button></h2>
- <div class="i">${w.ipa}</div><div>${w.meaning}</div>
+ list.innerHTML=d.map(w=>`<div class="c"><h2>${w.word} <button onclick="${w.audio?`new Audio('${w.audio}').play()`:`say('${w.word}')`}">🔊</button></h2>
+ <div class="i">${w.ipa} ${w.pos?'· '+w.pos:''}</div><div>${w.meaning}</div>${w.definition?'<small>'+w.definition+'</small><br>':''}
  <em>${w.example}</em> <button onclick="say('${w.example.replace(/'/g,"\\'")}')">🔊</button></div>`).join("")})
 </script></body></html>
